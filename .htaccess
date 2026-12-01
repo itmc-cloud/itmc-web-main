@@ -1,0 +1,11 @@
+# Hostinger / Apache settings for itmc.cloud
+
+# Custom "page not found" page
+ErrorDocument 404 /404.html
+
+# Don't list folder contents
+Options -Indexes
+
+# Keep project tooling and notes out of the public site
+RedirectMatch 404 ^/(tools|i18n|doc|docs)(/|$)
+RedirectMatch 404 /\.git

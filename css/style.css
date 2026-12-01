@@ -1608,6 +1608,50 @@ h3 {
     transform: translateY(-2px);
 }
 
+/* 404 page */
+.not-found {
+    padding: 120px 0;
+    border-bottom: 0;
+}
+
+.not-found-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px;
+}
+
+.not-found-grid > div + div {
+    padding-left: 48px;
+    border-left: 1px solid var(--line);
+}
+
+.not-found h2 {
+    margin-bottom: 1.25rem;
+    font-size: clamp(2.25rem, 5vw, 3.5rem);
+    line-height: 1.1;
+}
+
+.not-found .hero-actions {
+    margin-top: 1.75rem;
+}
+
+@media (max-width: 720px) {
+    .not-found {
+        padding: 64px 0;
+    }
+
+    .not-found-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .not-found-grid > div + div {
+        padding-left: 0;
+        padding-top: 40px;
+        border-left: 0;
+        border-top: 1px solid var(--line);
+    }
+}
+
 /* Language switch */
 .site-nav a.lang-switch {
     padding: 0.3rem 0.55rem;
