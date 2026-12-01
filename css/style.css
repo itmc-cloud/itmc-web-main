@@ -413,21 +413,43 @@ h3 {
     align-items: start;
 }
 
-.disciplines {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 2rem;
+.manifesto-intro {
+    font-weight: 500;
+    color: var(--navy) !important;
 }
 
-.disciplines li {
-    padding: 0.35rem 0.85rem;
-    font-size: 0.875rem;
-    font-weight: 500;
+.manifesto {
+    counter-reset: manifesto;
+    margin: 1.25rem 0 1.75rem;
+    border-top: 1px solid var(--line);
+}
+
+.manifesto li {
+    counter-increment: manifesto;
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    padding: 12px 0;
+    font-size: clamp(1.125rem, 1.8vw, 1.3rem);
+    font-weight: 600;
     color: var(--navy);
-    background: var(--paper);
-    border: 1px solid var(--line);
-    border-radius: 999px;
+    border-bottom: 1px solid var(--line);
+    transition: padding-left 0.2s ease, color 0.2s ease;
+}
+
+.manifesto li::before {
+    content: counter(manifesto, decimal-leading-zero);
+    flex: none;
+    width: 1.75rem;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    font-weight: 400;
+    color: var(--teal);
+}
+
+.manifesto li:hover {
+    padding-left: 8px;
+    color: var(--teal);
 }
 
 .mission {
