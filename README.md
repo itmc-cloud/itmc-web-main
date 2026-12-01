@@ -4,9 +4,10 @@ Static marketing site for ITMC Software Consulting.
 
 ## Structure
 
-- `index.html` – the single page (hero, services, work, about, contact)
+- `index.html` – home page (about, solutions, consulting, approach, quality, work, industries, FAQ, contact)
+- `services.html` – detailed services page (six service areas)
 - `css/style.css` – all styles; brand colors are defined as variables at the top
-- `js/functions.js` – mobile menu, footer year, and the project brief form
+- `js/functions.js` – mobile menu, project filter, approach cycle, services side menu, footer year, project brief form
 - `img/` – logo files
 - `doc/` – source content for services and projects
 

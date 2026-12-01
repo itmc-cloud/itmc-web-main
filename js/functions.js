@@ -148,6 +148,31 @@ if (cycle) {
     select(0);
 }
 
+/* Services page: highlight the area currently on screen in the side menu */
+const tocLinks = [...document.querySelectorAll(".toc a")];
+
+if (tocLinks.length && "IntersectionObserver" in window) {
+    const byId = new Map(tocLinks.map((link) => [link.hash.slice(1), link]));
+    const visible = new Set();
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) visible.add(entry.target.id);
+            else visible.delete(entry.target.id);
+        });
+        // Highlight the first area (in page order) that is on screen
+        const firstVisible = tocLinks.find((link) => visible.has(link.hash.slice(1)));
+        if (firstVisible) {
+            tocLinks.forEach((link) => link.classList.toggle("is-active", link === firstVisible));
+        }
+    }, { rootMargin: "-30% 0px -55% 0px" });
+
+    byId.forEach((_, id) => {
+        const section = document.getElementById(id);
+        if (section) observer.observe(section);
+    });
+}
+
 /* Footer year */
 const yearEl = document.getElementById("year");
 if (yearEl) yearEl.textContent = new Date().getFullYear();
