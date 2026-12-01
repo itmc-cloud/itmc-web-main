@@ -365,6 +365,103 @@ h3 {
     font-size: 1.0625rem;
 }
 
+/* Our story */
+.story {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
+    margin-bottom: 88px;
+}
+
+.story-copy h2 {
+    max-width: 16em;
+    margin-bottom: 1.5rem;
+}
+
+.story-copy > p:not(.eyebrow) {
+    max-width: 38em;
+    font-size: 1.125rem;
+    color: var(--ink-muted);
+}
+
+.story-copy > p + p {
+    margin-top: 1rem;
+}
+
+.story-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+    margin-top: 2rem;
+}
+
+.story-facts li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--navy);
+}
+
+.story-facts svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: var(--teal);
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.story-quote {
+    position: relative;
+    margin: 0;
+    padding: 64px 36px 36px;
+    background: var(--paper-alt);
+    border-left: 4px solid var(--teal);
+    border-radius: 0 4px 4px 0;
+}
+
+.story-quote::before {
+    content: "\201C";
+    position: absolute;
+    top: 6px;
+    left: 30px;
+    font-size: 5rem;
+    line-height: 1;
+    font-weight: 700;
+    color: var(--sky);
+}
+
+.story-quote blockquote {
+    margin: 0;
+}
+
+.story-quote blockquote p {
+    font-size: clamp(1.375rem, 2.3vw, 1.75rem);
+    line-height: 1.35;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+.story-quote figcaption {
+    margin-top: 1.25rem;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--teal);
+}
+
+.values-head {
+    margin-bottom: 24px;
+}
+
+.values-head h3 {
+    font-size: clamp(1.5rem, 2.5vw, 1.875rem);
+    font-weight: 600;
+}
+
 /* Values */
 .values {
     display: grid;
@@ -1813,6 +1910,7 @@ h3 {
     .hero-grid,
     .about-grid,
     .about-layout,
+    .story,
     .consult-layout,
     .contact-grid {
         grid-template-columns: 1fr;
