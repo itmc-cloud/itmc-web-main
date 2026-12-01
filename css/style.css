@@ -1608,6 +1608,23 @@ h3 {
     transform: translateY(-2px);
 }
 
+/* Language switch */
+.site-nav a.lang-switch {
+    padding: 0.3rem 0.55rem;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    color: var(--teal);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+}
+
+.site-nav a.lang-switch:hover {
+    color: var(--navy);
+    border-color: var(--teal);
+}
+
 /* ===== Services page ===== */
 .site-nav a[aria-current="page"] {
     color: var(--teal);

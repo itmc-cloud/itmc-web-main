@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Caso de estudio: red de detección de sismos · ITMC Software Consulting and Technical Support</title>
+    <meta name="description" content="Una app experimental para Android en la que cada teléfono funciona como un nodo sensor, comparte datos de movimiento a través de Firebase y alerta a los demás nodos cuando detecta un sismo.">
+    <meta name="theme-color" content="#23223d">
+    <meta property="og:title" content="Caso de estudio: red de detección de sismos · ITMC Software Consulting and Technical Support">
+    <meta property="og:description" content="Una app experimental para Android en la que cada teléfono funciona como un nodo sensor, comparte datos de movimiento a través de Firebase y alerta a los demás nodos cuando detecta un sismo.">
+    <meta property="og:image" content="../img/itmc.png">
+    <link rel="icon" type="image/png" href="../img/itmc-transparent.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Ir al contenido</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="Inicio de ITMC">
+                <img src="../img/itmc-transparent.png" alt="ITMC" width="112" height="35">
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span class="sr-only">Menú</span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+            <nav id="site-nav" class="site-nav">
+                <a href="about.html">Nosotros</a>
+                <a href="services.html">Servicios</a>
+                <a href="work.html" aria-current="page">Proyectos</a>
+                <a href="contact.html">Contacto</a>
+                <a class="lang-switch" href="../case-earthquake.html" hreflang="en" lang="en" aria-label="View this page in English">EN</a>
+                <a href="contact.html" class="btn btn-small">Agendar una consulta</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero case-hero">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Inicio</a> <span aria-hidden="true">/</span> <a href="work.html">Proyectos</a> <span aria-hidden="true">/</span> Caso de estudio</p>
+                <p class="eyebrow">Prototipo de investigación</p>
+                <h1>Teléfonos comunes convertidos en una red de detección de sismos</h1>
+                <p class="lead">Una app experimental para Android en la que cada teléfono funciona como un nodo sensor, comparte datos de movimiento a través de Firebase y alerta a los demás nodos cuando detecta un sismo.</p>
+                <dl class="case-facts">
+                    <div>
+                        <dt>Tipo</dt>
+                        <dd>Prototipo de investigación</dd>
+                    </div>
+                    <div>
+                        <dt>Servicios</dt>
+                        <dd>Desarrollo Android, datos en tiempo real, notificaciones</dd>
+                    </div>
+                    <div>
+                        <dt>Plataforma</dt>
+                        <dd>Android</dd>
+                    </div>
+                    <div>
+                        <dt>Tecnología</dt>
+                        <dd>Android, Firebase, sensores del dispositivo, notificaciones push</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container case-body">
+                <article class="case-content">
+                    <section>
+                        <h2>El reto</h2>
+                        <p>Los equipos sísmicos especializados son costosos y no están en todas partes. Los teléfonos inteligentes, en cambio, están en todos lados, y cada uno tiene sensores de movimiento.</p>
+                        <p>La pregunta detrás de este proyecto: ¿puede un grupo de teléfonos comunes trabajar en conjunto para detectar un sismo y avisarse entre sí en tiempo real?</p>
+                    </section>
+                    <section>
+                        <h2>Lo que construimos</h2>
+                        <ul class="checklist">
+                            <li>Una app para Android que lee los sensores de movimiento del teléfono</li>
+                            <li>Cada dispositivo se registra como nodo y envía sus lecturas a un servidor de Firebase</li>
+                            <li>Detección de sismos a partir de los datos combinados de los sensores</li>
+                            <li>Notificaciones push que alertan a los demás nodos</li>
+                            <li>Reportes de los eventos registrados</li>
+                        </ul>
+                    </section>
+                    <section>
+                        <h2>Cómo trabajamos</h2>
+                        <ol class="consult-list">
+                            <li>
+                                <h3>Prototipo</h3>
+                                <p>Empezamos con la versión más simple capaz de leer los sensores y enviar datos.</p>
+                            </li>
+                            <li>
+                                <h3>Probar</h3>
+                                <p>Probamos la app con varios dispositivos a la vez para ver cómo se comportan los nodos en conjunto.</p>
+                            </li>
+                            <li>
+                                <h3>Mejorar</h3>
+                                <p>Cada ronda de pruebas mejoró cómo se envían, detectan y reportan los datos.</p>
+                            </li>
+                        </ol>
+                    </section>
+                    <section class="case-outcome">
+                        <h2>El resultado</h2>
+                        <p>Un prototipo funcional que demuestra que una red de teléfonos puede compartir datos de sensores en tiempo real y notificarse cuando ocurre algo. El mismo enfoque podría aplicarse a otros tipos de monitoreo con sensores, como la vibración de equipos o dispositivos de campo.</p>
+                    </section>
+                </article>
+                <aside class="case-aside">
+                    <p class="eyebrow">¿Tiene un proyecto similar?</p>
+                    <p>Es probable que ya hayamos resuelto algo parecido. Cuéntenos su situación.</p>
+                    <a href="contact.html" class="btn">Agendar una consulta</a>
+                    <a href="work.html" class="link-arrow">Todos los proyectos</a>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Casos de estudio</p>
+                    <h2>Más de nuestro trabajo</h2>
+                </div>
+                <ul class="solution-cards case-cards">
+                    <li>
+                        <a href="case-laboratory.html" class="solution-card">
+                            <span class="solution-num">Laboratorio clínico</span>
+                            <h3>Sistema de gestión de laboratorio</h3>
+                            <p>Un sistema web de gestión de laboratorio que permite a los pacientes agendar y dar seguimiento a sus citas, y le da al personal un solo lugar para manejar el flujo de trabajo diario.</p>
+                            <span class="link-arrow">Ver el caso de estudio</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="case-erp.html" class="solution-card">
+                            <span class="solution-num">Negocio minorista</span>
+                            <h3>ERP a la medida</h3>
+                            <p>Un mini ERP construido según cómo el negocio vende, compra y reporta, para que toda la empresa trabaje con los mismos datos.</p>
+                            <span class="link-arrow">Ver el caso de estudio</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Call to action -->
+        <section class="section contact cta-band">
+            <div class="container cta-inner">
+                <div>
+                    <h2>¿Tiene un problema similar?</h2>
+                    <p class="lead">Cuéntenos qué está frenando a su equipo y le sugeriremos por dónde empezar.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn btn-light">Agendar una consulta</a>
+                    <a class="btn btn-wa" data-whatsapp hidden target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.2 1.6 2.1 2.1.3.2.4.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.2 1.2-.6 1.5-.5.4-1.3.6-2.1.4-1.3-.3-2.7-1-3.9-2.2-1.4-1.4-2.2-3-2.4-4.1-.1-.8.1-1.5.4-1.9z"/></svg>WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="../img/itmc-transparent.png" alt="ITMC" width="112" height="35">
+                <p>Ingeniería de software y consultoría tecnológica. Empresa familiar de Chitré, Panamá.</p>
+                <p class="footer-motto">Su éxito es nuestro compromiso.</p>
+            </div>
+            <nav aria-label="Pie de página">
+                <p class="footer-title">Empresa</p>
+                <a href="about.html">Nosotros</a>
+                <a href="services.html">Servicios</a>
+                <a href="qa.html">QA como servicio</a>
+                <a href="work.html">Proyectos</a>
+                <a href="contact.html">Contacto</a>
+            </nav>
+            <div>
+                <p class="footer-title">Contáctenos</p>
+                <a href="mailto:info@itmc.cloud">info@itmc.cloud</a>
+                <a data-whatsapp hidden target="_blank" rel="noopener">WhatsApp</a>
+                <span>Chitré, Panamá</span>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span id="year">2026</span> ITMC Software Consulting and Technical Support</p>
+        </div>
+    </footer>
+
+    <a class="wa-float" data-whatsapp hidden target="_blank" rel="noopener" aria-label="Escriba a ITMC por WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.2 1.6 2.1 2.1.3.2.4.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.2 1.2-.6 1.5-.5.4-1.3.6-2.1.4-1.3-.3-2.7-1-3.9-2.2-1.4-1.4-2.2-3-2.4-4.1-.1-.8.1-1.5.4-1.9z"/></svg>
+    </a>
+
+    <script src="../js/functions.js"></script>
+</body>
+</html>

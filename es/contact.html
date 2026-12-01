@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacto · ITMC Software Consulting and Technical Support</title>
+    <meta name="description" content="Contacte a ITMC por correo o WhatsApp para hablar sobre su proyecto.">
+    <meta name="theme-color" content="#23223d">
+    <meta property="og:title" content="Contacto · ITMC Software Consulting and Technical Support">
+    <meta property="og:description" content="Contacte a ITMC por correo o WhatsApp para hablar sobre su proyecto.">
+    <meta property="og:image" content="../img/itmc.png">
+    <link rel="icon" type="image/png" href="../img/itmc-transparent.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Ir al contenido</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="Inicio de ITMC">
+                <img src="../img/itmc-transparent.png" alt="ITMC" width="112" height="35">
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span class="sr-only">Menú</span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+            <nav id="site-nav" class="site-nav">
+                <a href="about.html">Nosotros</a>
+                <a href="services.html">Servicios</a>
+                <a href="work.html">Proyectos</a>
+                <a href="contact.html" aria-current="page">Contacto</a>
+                <a class="lang-switch" href="../contact.html" hreflang="en" lang="en" aria-label="View this page in English">EN</a>
+                <a href="contact.html" class="btn btn-small">Agendar una consulta</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Contact -->
+        <section id="contact" class="section contact contact-page">
+            <div class="container contact-grid">
+                <div class="contact-intro">
+                    <p class="eyebrow">Contacto</p>
+                    <h1>Hablemos de su negocio</h1>
+                    <p class="lead">Cuéntenos qué está frenando a su equipo. Le responderemos con preguntas, una primera visión de las opciones y cómo lo abordaríamos.</p>
+                    <ul class="contact-channels">
+                        <li>
+                            <span class="eyebrow">Correo</span>
+                            <a href="mailto:info@itmc.cloud" class="contact-email">info@itmc.cloud</a>
+                        </li>
+                        <li data-whatsapp hidden>
+                            <span class="eyebrow">WhatsApp</span>
+                            <a data-whatsapp hidden target="_blank" rel="noopener" class="contact-email">Escríbanos</a>
+                        </li>
+                        <li>
+                            <span class="eyebrow">Ubicación</span>
+                            <span class="contact-email">Chitré, Panamá</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <form class="brief" id="brief-form" novalidate>
+                    <fieldset class="brief-field">
+                        <legend>¿Qué necesita?</legend>
+                        <div class="chips">
+                            <label class="chip"><input type="checkbox" name="type" value="Consultoría y análisis"><span>Consultoría</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Sistema ERP"><span>ERP</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="CRM"><span>CRM</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Citas y agendamiento"><span>Sistema de citas</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="App Android"><span>App Android</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="IA y automatización"><span>IA y automatización</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Software a la medida o plataforma web"><span>Software a la medida</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Soporte para un sistema existente"><span>Soporte</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Aún no estoy seguro"><span>Aún no estoy seguro</span></label>
+                        </div>
+                    </fieldset>
+
+                    <div class="brief-row">
+                        <label class="brief-field">
+                            <span>Su nombre</span>
+                            <input type="text" name="name" autocomplete="name" required>
+                        </label>
+                        <label class="brief-field">
+                            <span>Empresa <em>(opcional)</em></span>
+                            <input type="text" name="company" autocomplete="organization">
+                        </label>
+                    </div>
+
+                    <label class="brief-field">
+                        <span>¿Cuándo le gustaría empezar?</span>
+                        <select name="timeline">
+                            <option value="Lo antes posible">Lo antes posible</option>
+                            <option value="En los próximos 1–3 meses" selected>En los próximos 1–3 meses</option>
+                            <option value="Más adelante este año">Más adelante este año</option>
+                            <option value="Solo estoy explorando">Solo estoy explorando</option>
+                        </select>
+                    </label>
+
+                    <label class="brief-field">
+                        <span>¿Qué problema quiere resolver?</span>
+                        <textarea name="details" rows="4" required placeholder="Ej.: Llevamos los pedidos en hojas de cálculo y siempre perdemos el control del inventario."></textarea>
+                    </label>
+
+                    <div class="brief-actions">
+                        <button type="submit" name="channel" value="email" class="btn btn-light">Enviar por correo</button>
+                        <button type="submit" name="channel" value="whatsapp" class="btn btn-wa" data-whatsapp hidden>Enviar por WhatsApp</button>
+                        <p class="brief-note" id="brief-status" role="status">Abre su aplicación de correo con los datos ya escritos.</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="section">
+            <div class="container about-grid">
+                <div class="section-head">
+                    <p class="eyebrow">Preguntas frecuentes</p>
+                    <h2>Preguntas frecuentes</h2>
+                </div>
+                <div class="faq">
+                    <details>
+                        <summary>¿Tenemos que desarrollar algo después de una consultoría?</summary>
+                        <p>No. El análisis y las recomendaciones son suyos. A veces la mejor respuesta es un producto existente o un cambio de proceso, y se lo diremos si ese es el caso.</p>
+                    </details>
+                    <details>
+                        <summary>¿La inteligencia artificial es adecuada para mi negocio?</summary>
+                        <p>No siempre. Primero revisamos sus procesos y datos, y luego le indicamos dónde la IA ahorraría tiempo real y dónde una automatización más simple hace mejor el trabajo y cuesta menos.</p>
+                    </details>
+                    <details>
+                        <summary>¿Por qué un ERP a la medida en lugar de uno comercial?</summary>
+                        <p>Los ERP comerciales funcionan bien cuando sus procesos coinciden con los del sistema. Cuando no, un sistema construido según su flujo de trabajo puede ser más sencillo de usar para su equipo. Durante el análisis comparamos ambas opciones con honestidad.</p>
+                    </details>
+                    <details>
+                        <summary>¿Cómo se aseguran de que el software no tenga errores?</summary>
+                        <p>Cada cambio pasa por revisión de código y pruebas, y usted aprueba las nuevas versiones en un ambiente de pruebas antes de publicarlas. Si aparece un problema después del lanzamiento, lo corregimos como parte de nuestro soporte.</p>
+                    </details>
+                    <details>
+                        <summary>¿Cuánto cuesta un proyecto?</summary>
+                        <p>Depende del tamaño del sistema. Después de una primera conversación le enviamos un alcance por escrito con un estimado, para que conozca el costo antes de empezar.</p>
+                    </details>
+                    <details>
+                        <summary>¿Cuánto tarda un proyecto típico?</summary>
+                        <p>Los sitios web y herramientas más pequeños pueden tomar algunas semanas. Los sistemas empresariales, como un ERP o una plataforma de citas, suelen tomar algunos meses y se entregan por etapas para que pueda empezar a usar partes desde temprano.</p>
+                    </details>
+                    <details>
+                        <summary>¿Pueden trabajar en un sistema que hizo otra persona?</summary>
+                        <p>Sí. Empezamos con una revisión del código y la infraestructura existentes, y luego le recomendamos si conviene mantenerlo, mejorarlo o reemplazarlo.</p>
+                    </details>
+                    <details>
+                        <summary>¿Qué pasa después del lanzamiento?</summary>
+                        <p>Brindamos capacitación y documentación, y ofrecemos soporte continuo para correcciones, actualizaciones y nuevas funcionalidades. No queda atado a nosotros: el código y la documentación son suyos para llevarlos a donde quiera.</p>
+                    </details>
+                    <details>
+                        <summary>No sé bien qué necesito. ¿Podemos conversar igual?</summary>
+                        <p>Sí. Muchos proyectos empiezan con la descripción de un problema y no con una lista de funcionalidades. Cuéntenos qué no está funcionando y le sugeriremos opciones.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="../img/itmc-transparent.png" alt="ITMC" width="112" height="35">
+                <p>Ingeniería de software y consultoría tecnológica. Empresa familiar de Chitré, Panamá.</p>
+                <p class="footer-motto">Su éxito es nuestro compromiso.</p>
+            </div>
+            <nav aria-label="Pie de página">
+                <p class="footer-title">Empresa</p>
+                <a href="about.html">Nosotros</a>
+                <a href="services.html">Servicios</a>
+                <a href="qa.html">QA como servicio</a>
+                <a href="work.html">Proyectos</a>
+                <a href="contact.html">Contacto</a>
+            </nav>
+            <div>
+                <p class="footer-title">Contáctenos</p>
+                <a href="mailto:info@itmc.cloud">info@itmc.cloud</a>
+                <a data-whatsapp hidden target="_blank" rel="noopener">WhatsApp</a>
+                <span>Chitré, Panamá</span>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span id="year">2026</span> ITMC Software Consulting and Technical Support</p>
+        </div>
+    </footer>
+
+    <a class="wa-float" data-whatsapp hidden target="_blank" rel="noopener" aria-label="Escriba a ITMC por WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.2 1.6 2.1 2.1.3.2.4.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.2 1.2-.6 1.5-.5.4-1.3.6-2.1.4-1.3-.3-2.7-1-3.9-2.2-1.4-1.4-2.2-3-2.4-4.1-.1-.8.1-1.5.4-1.9z"/></svg>
+    </a>
+
+    <script src="../js/functions.js"></script>
+</body>
+</html>

@@ -3,7 +3,41 @@ const CONTACT_EMAIL = "info@itmc.cloud";
 // WhatsApp number in international format, digits only, e.g. "50760000000".
 // While this is empty, every WhatsApp button on the site stays hidden.
 const WHATSAPP_NUMBER = "";
-const WHATSAPP_GREETING = "Hi ITMC, I'd like to talk about a project.";
+
+/* Interface text in English and Spanish, picked from <html lang> */
+const IS_SPANISH = document.documentElement.lang.toLowerCase().startsWith("es");
+const T = IS_SPANISH
+    ? {
+        greeting: "Hola ITMC, me gustaría hablar sobre un proyecto.",
+        showing: (shown, total) => `Mostrando ${shown} de ${total} proyectos`,
+        chooseChannel: "Elija correo o WhatsApp. Su mensaje se escribe solo, listo para enviar.",
+        missing: "Por favor agregue su nombre y una breve descripción.",
+        inquiry: "Consulta de proyecto",
+        newProject: "Nuevo proyecto",
+        name: "Nombre",
+        company: "Empresa",
+        lookingFor: "Busca",
+        notSpecified: "No especificado",
+        timeline: "Inicio",
+        whatsappOpened: "WhatsApp se abrió con su mensaje. Solo presione enviar.",
+        emailOpened: (email) => `Se abrió un borrador de correo. Si no pasó nada, escríbanos directamente a ${email}.`,
+    }
+    : {
+        greeting: "Hi ITMC, I'd like to talk about a project.",
+        showing: (shown, total) => `Showing ${shown} of ${total} projects`,
+        chooseChannel: "Choose email or WhatsApp. Your message is written for you, ready to send.",
+        missing: "Please add your name and a short description.",
+        inquiry: "Project inquiry",
+        newProject: "New project",
+        name: "Name",
+        company: "Company",
+        lookingFor: "Looking for",
+        notSpecified: "Not specified",
+        timeline: "Timeline",
+        whatsappOpened: "WhatsApp opened with your message. Just press send.",
+        emailOpened: (email) => `Email draft opened. If nothing happened, write to ${email} directly.`,
+    };
+const WHATSAPP_GREETING = T.greeting;
 
 const whatsappDigits = WHATSAPP_NUMBER.replace(/\D/g, "");
 const whatsappLink = (text) =>
@@ -62,7 +96,7 @@ function applyFilter(category) {
         btn.setAttribute("aria-pressed", String(btn.dataset.filter === category));
     });
     if (workCount) {
-        workCount.textContent = `Showing ${shown} of ${workItems.length} projects`;
+        workCount.textContent = T.showing(shown, workItems.length);
     }
 }
 
@@ -200,7 +234,7 @@ const briefStatus = document.getElementById("brief-status");
 
 if (briefForm) {
     if (whatsappDigits) {
-        briefStatus.textContent = "Choose email or WhatsApp. Your message is written for you, ready to send.";
+        briefStatus.textContent = T.chooseChannel;
     }
     const defaultNote = briefStatus.textContent;
 
@@ -225,17 +259,17 @@ if (briefForm) {
         if (missing.length) {
             missing.forEach((field) => field.classList.add("is-invalid"));
             missing[0].focus();
-            briefStatus.textContent = "Please add your name and a short description.";
+            briefStatus.textContent = T.missing;
             briefStatus.classList.add("is-error");
             return;
         }
 
-        const subject = `Project inquiry: ${types[0] || "New project"}${company ? ` – ${company}` : ""}`;
-        const lines = [`Name: ${name}`];
-        if (company) lines.push(`Company: ${company}`);
+        const subject = `${T.inquiry}: ${types[0] || T.newProject}${company ? ` – ${company}` : ""}`;
+        const lines = [`${T.name}: ${name}`];
+        if (company) lines.push(`${T.company}: ${company}`);
         lines.push(
-            `Looking for: ${types.length ? types.join(", ") : "Not specified"}`,
-            `Timeline: ${timeline}`,
+            `${T.lookingFor}: ${types.length ? types.join(", ") : T.notSpecified}`,
+            `${T.timeline}: ${timeline}`,
             "",
             details
         );
@@ -248,11 +282,11 @@ if (briefForm) {
 
         if (channel === "whatsapp") {
             window.open(whatsappLink(`${subject}\n\n${body}`), "_blank", "noopener");
-            briefStatus.textContent = "WhatsApp opened with your message. Just press send.";
+            briefStatus.textContent = T.whatsappOpened;
         } else {
             window.location.href =
                 `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-            briefStatus.textContent = `Email draft opened. If nothing happened, write to ${CONTACT_EMAIL} directly.`;
+            briefStatus.textContent = T.emailOpened(CONTACT_EMAIL);
         }
         setTimeout(() => {
             briefStatus.textContent = defaultNote;

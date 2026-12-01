@@ -9,6 +9,11 @@ Static marketing site for ITMC Software Consulting.
 - `services.html` – six service areas, consulting detail, engagement models, technology
 - `work.html` – all projects with filters
 - `contact.html` – project brief form, email and WhatsApp, FAQ
+- `qa.html` – QA as a Service
+- `case-*.html` – case studies (laboratory system, custom ERP, earthquake detection network)
+- `es/` – Spanish version of every page (generated, do not edit by hand)
+- `i18n/es.json` – English to Spanish translations used to build `es/`
+- `tools/build_es.py` – builds the Spanish pages
 - `css/style.css` – all styles; brand colors are variables at the top
 - `js/functions.js` – menu, WhatsApp setup, project filter, approach cycle, services side menu, contact form
 - `img/` – logo files
@@ -23,6 +28,18 @@ No build step. Open `index.html` in a browser, or serve the folder:
 ```sh
 npx serve .
 ```
+
+## Spanish version
+
+The Spanish pages in `es/` are generated from the English pages. After changing any English page:
+
+```sh
+python tools/build_es.py build
+```
+
+The script lists any new text that has no translation yet (it stays in English until you add it).
+Add those lines to `i18n/es.json` and run the build again. Interface messages in
+`js/functions.js` (form feedback, project count) have English and Spanish versions in the `T` object.
 
 ## WhatsApp
 
