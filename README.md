@@ -135,12 +135,31 @@ All settings are at the top of `js/functions.js`.
 |---|---|
 | `CONTACT_EMAIL` | Address the contact form writes to (`info@itmc.cloud`). Also update the `mailto:` links in the pages. |
 | `WHATSAPP_NUMBER` | WhatsApp number in international format, digits only (e.g. `50760000000`). While empty, every WhatsApp button stays hidden. |
+| `GOOGLE_TAG_ID` | Google Analytics 4 measurement ID (`G-EQ3M5H07B1`), or a Tag Manager container (`GTM-…`). While empty, no analytics code or cookie notice appears. Only active on itmc.cloud, so previews and local testing aren't counted. |
 
 ### Contact form
 
 The project brief form on `contact.html` does not send data to a server. It writes a structured
 message and opens either the visitor's email app (to `CONTACT_EMAIL`) or WhatsApp (when
 `WHATSAPP_NUMBER` is set). No backend, database or third-party form service is involved.
+
+### Visitor statistics
+
+The site uses **Google Analytics 4** (measurement ID `G-EQ3M5H07B1`), loaded only after the visitor
+accepts the cookie notice (shown in English or Spanish to match the page). The choice is remembered
+in the browser, and a "Cookie settings" link in the footer lets visitors change it.
+
+Statistics (visitors, page views, top pages, countries, devices, traffic sources) appear at
+https://analytics.google.com under **Reports**. Only visitors who accept cookies are counted.
+**Reports → Realtime** shows visits within seconds, which is useful to confirm it works.
+
+**Google Tag Manager:** ITMC also has a container (`GTM-MCZK6L6T`). To manage tags from Tag Manager
+instead, put that ID in `GOOGLE_TAG_ID` and add a **Google Tag** with `G-EQ3M5H07B1` inside the
+container (trigger: Initialization – All Pages), then publish the container. Use one or the other,
+not both, or visits are counted twice.
+
+For Google search terms and clicks, add itmc.cloud to https://search.google.com/search-console and
+submit `https://itmc.cloud/sitemap.xml`.
 
 ### Founder photo
 
