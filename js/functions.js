@@ -1,5 +1,22 @@
 const CONTACT_EMAIL = "info@itmc.cloud";
 
+// WhatsApp number in international format, digits only, e.g. "50760000000".
+// While this is empty, every WhatsApp button on the site stays hidden.
+const WHATSAPP_NUMBER = "";
+const WHATSAPP_GREETING = "Hi ITMC, I'd like to talk about a project.";
+
+const whatsappDigits = WHATSAPP_NUMBER.replace(/\D/g, "");
+const whatsappLink = (text) =>
+    `https://wa.me/${whatsappDigits}?text=${encodeURIComponent(text)}`;
+
+/* WhatsApp buttons: fill in the link and show them once a number is set */
+if (whatsappDigits) {
+    document.querySelectorAll("[data-whatsapp]").forEach((el) => {
+        if (el.tagName === "A") el.href = whatsappLink(WHATSAPP_GREETING);
+        el.hidden = false;
+    });
+}
+
 /* Mobile menu */
 const menuToggle = document.querySelector(".menu-toggle");
 const siteNav = document.querySelector(".site-nav");
@@ -177,11 +194,14 @@ if (tocLinks.length && "IntersectionObserver" in window) {
 const yearEl = document.getElementById("year");
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-/* Project brief builder: turns the form into a pre-filled email draft */
+/* Project brief builder: turns the form into a pre-filled email or WhatsApp message */
 const briefForm = document.getElementById("brief-form");
 const briefStatus = document.getElementById("brief-status");
 
 if (briefForm) {
+    if (whatsappDigits) {
+        briefStatus.textContent = "Choose email or WhatsApp. Your message is written for you, ready to send.";
+    }
     const defaultNote = briefStatus.textContent;
 
     briefForm.addEventListener("input", (event) => {
@@ -220,12 +240,20 @@ if (briefForm) {
             details
         );
         const body = lines.join("\n");
-
-        window.location.href =
-            `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        const channel = event.submitter && event.submitter.value === "whatsapp" && whatsappDigits
+            ? "whatsapp"
+            : "email";
 
         briefStatus.classList.remove("is-error");
-        briefStatus.textContent = `Email draft opened. If nothing happened, write to ${CONTACT_EMAIL} directly.`;
+
+        if (channel === "whatsapp") {
+            window.open(whatsappLink(`${subject}\n\n${body}`), "_blank", "noopener");
+            briefStatus.textContent = "WhatsApp opened with your message. Just press send.";
+        } else {
+            window.location.href =
+                `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            briefStatus.textContent = `Email draft opened. If nothing happened, write to ${CONTACT_EMAIL} directly.`;
+        }
         setTimeout(() => {
             briefStatus.textContent = defaultNote;
         }, 8000);

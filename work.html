@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Work · ITMC Software Consulting and Technical Support</title>
+    <meta name="description" content="21 projects across healthcare, retail, finance, media, research and IT operations.">
+    <meta name="theme-color" content="#23223d">
+    <meta property="og:title" content="Work · ITMC Software Consulting and Technical Support">
+    <meta property="og:description" content="21 projects across healthcare, retail, finance, media, research and IT operations.">
+    <meta property="og:image" content="img/itmc.png">
+    <link rel="icon" type="image/png" href="img/itmc-transparent.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="ITMC home">
+                <img src="img/itmc-transparent.png" alt="ITMC" width="112" height="35">
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span class="sr-only">Menu</span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+            <nav id="site-nav" class="site-nav">
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="work.html" aria-current="page">Work</a>
+                <a href="contact.html">Contact</a>
+                <a href="contact.html" class="btn btn-small">Book a consultation</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Home</a> <span aria-hidden="true">/</span> Work</p>
+                <h1>Software that solves real business problems.</h1>
+                <p class="lead">21 projects for laboratories, clinics, retailers, radio stations, churches and IT teams. Filter by type to see what's closest to your needs.</p>
+            </div>
+        </section>
+
+        <!-- Work -->
+        <section id="work" class="section">
+            <div class="container">
+                <div class="section-head section-head-split">
+                    <div>
+                        <h2>All projects</h2>
+                        <p class="section-note">Client names are kept confidential. Project details are available on request.</p>
+                    </div>
+                    <div class="filters" role="group" aria-label="Filter projects">
+                        <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
+                        <button type="button" class="filter" data-filter="web" aria-pressed="false">Web &amp; SaaS</button>
+                        <button type="button" class="filter" data-filter="business" aria-pressed="false">Business systems</button>
+                        <button type="button" class="filter" data-filter="mobile" aria-pressed="false">Android</button>
+                        <button type="button" class="filter" data-filter="media" aria-pressed="false">Media &amp; radio</button>
+                        <button type="button" class="filter" data-filter="sites" aria-pressed="false">Websites</button>
+                        <button type="button" class="filter" data-filter="automation" aria-pressed="false">Automation</button>
+                    </div>
+                </div>
+
+                <ul class="work-list" id="work-list">
+                    <li class="work-item" data-category="web">
+                        <div class="work-title">
+                            <h3>Laboratory management system</h3>
+                            <span>Clinical laboratory</span>
+                        </div>
+                        <p>Appointment booking, sample workflow tracking and a portal where patients follow their appointments.</p>
+                        <p class="meta">PHP · MySQL · JavaScript</p>
+                    </li>
+                    <li class="work-item" data-category="web">
+                        <div class="work-title">
+                            <h3>Appointment booking system</h3>
+                            <span>Medical clinic</span>
+                        </div>
+                        <p>Online booking for a doctor's practice: patients choose a service and time slot, and the clinic manages its daily schedule in one place.</p>
+                        <p class="meta">React · PostgreSQL · CSS</p>
+                    </li>
+                    <li class="work-item" data-category="web">
+                        <div class="work-title">
+                            <h3>Financial tracking platform</h3>
+                            <span>SaaS product</span>
+                        </div>
+                        <p>Income and expense tracking with running balances and exportable financial reports.</p>
+                        <p class="meta">React · Tailwind · Express · PostgreSQL</p>
+                    </li>
+                    <li class="work-item" data-category="web">
+                        <div class="work-title">
+                            <h3>Online store with admin panel</h3>
+                            <span>Window blinds retailer</span>
+                        </div>
+                        <p>Product sales online, with an admin panel where staff manage the catalog and incoming orders.</p>
+                        <p class="meta">Python · SQLite</p>
+                    </li>
+                    <li class="work-item" data-category="business">
+                        <div class="work-title">
+                            <h3>Custom ERP</h3>
+                            <span>Retail business</span>
+                        </div>
+                        <p>Sales, inventory, purchasing, clients and staff managed in one system, with reporting across all of them.</p>
+                        <p class="meta">PHP · MySQL · JavaScript</p>
+                    </li>
+                    <li class="work-item" data-category="business">
+                        <div class="work-title">
+                            <h3>Desktop CRM</h3>
+                            <span>Small business</span>
+                        </div>
+                        <p>Windows and macOS application for managing clients and their purchase history.</p>
+                        <p class="meta">C · Python · SQLite</p>
+                    </li>
+                    <li class="work-item" data-category="business">
+                        <div class="work-title">
+                            <h3>Veterinary patient management</h3>
+                            <span>Veterinary professional</span>
+                        </div>
+                        <p>Keeps a complete record for each animal and its owner, with a calendar for notes, scheduled check-ups and follow-up controls so no treatment is missed.</p>
+                        <p class="meta">Patient records · Calendar · Follow-up reminders</p>
+                    </li>
+                    <li class="work-item" data-category="mobile">
+                        <div class="work-title">
+                            <h3>Android radio player</h3>
+                            <span>Radio station</span>
+                        </div>
+                        <p>Native Android app that connects to the station's audio streaming server so listeners can tune in live from their phones.</p>
+                        <p class="meta">Android · Audio streaming</p>
+                    </li>
+                    <li class="work-item" data-category="mobile">
+                        <div class="work-title">
+                            <h3>Earthquake detection network</h3>
+                            <span>Research prototype</span>
+                        </div>
+                        <p>Experimental Android app that turns phones into sensor nodes. Each device reads its motion sensors and sends data to a Firebase server; when shaking is detected, the other nodes receive an alert. Includes reports of recorded events.</p>
+                        <p class="meta">Android · Firebase · Device sensors · Push notifications</p>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>Radio streaming platform</h3>
+                            <span>Online radio station</span>
+                        </div>
+                        <p>Live-streaming website, Android app and the Docker-based media server behind both.</p>
+                        <p class="meta">React · Vite · Android · Docker</p>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>Live video streaming pipeline</h3>
+                            <span>Live broadcast production</span>
+                        </div>
+                        <p>Takes live feeds from video cameras, processes them, and streams the result to online platforms such as Facebook and Instagram, so an event can go live on several channels at once.</p>
+                        <p class="meta">Camera capture · Video encoding · Multi-platform streaming</p>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>Digital radio messaging app</h3>
+                            <span>VHF/UHF radio communication</span>
+                        </div>
+                        <p>Encodes and decodes text as audio so it can be sent over handheld radios such as Baofeng and other VHF/UHF equipment. Supports several modulation techniques and can also transmit images over the same audio link.</p>
+                        <p class="meta">Digital signal processing · Audio modulation · Image transmission</p>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>Live broadcast overlays</h3>
+                            <span>Streaming production</span>
+                        </div>
+                        <p>OBS plug-in for real-time lower-third graphics with live text updates and animations.</p>
+                        <p class="meta">JavaScript · Python · CSS</p>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>Worship presentation system</h3>
+                            <span>Church</span>
+                        </div>
+                        <p>Back-end service and web interface for running OpenLP presentations during live services.</p>
+                        <p class="meta">React · Node.js · SQLite</p>
+                    </li>
+                    <li class="work-item" data-category="sites">
+                        <div class="work-title">
+                            <h3>Community website</h3>
+                            <span>Church</span>
+                        </div>
+                        <p>Event schedules, announcements, sermon media and contact forms for a religious organization.</p>
+                        <p class="meta">React · Tailwind</p>
+                    </li>
+                    <li class="work-item" data-category="sites">
+                        <div class="work-title">
+                            <h3>Blog and online store</h3>
+                            <span>Content publisher</span>
+                        </div>
+                        <p>WordPress site combining a blog with product sales, managed by the client's own team.</p>
+                        <p class="meta">WordPress</p>
+                    </li>
+                    <li class="work-item" data-category="sites">
+                        <div class="work-title">
+                            <h3>Product catalog website</h3>
+                            <span>Window blinds company</span>
+                        </div>
+                        <p>Online catalog of products with an inquiry system that sends requests straight to the sales team.</p>
+                        <p class="meta">HTML · CSS · JavaScript</p>
+                    </li>
+                    <li class="work-item" data-category="sites">
+                        <div class="work-title">
+                            <h3>Art portfolio website</h3>
+                            <span>Graphic designer</span>
+                        </div>
+                        <p>Portfolio site presenting a graphic artist's work in a clean gallery that keeps the focus on the artwork.</p>
+                        <p class="meta">Portfolio · Gallery</p>
+                    </li>
+                    <li class="work-item" data-category="automation">
+                        <div class="work-title">
+                            <h3>File integrity automation</h3>
+                            <span>IT operations</span>
+                        </div>
+                        <p>Scheduled Linux job that counts, orders and verifies files across servers over SSH.</p>
+                        <p class="meta">Linux · SSH · Shell</p>
+                    </li>
+                    <li class="work-item" data-category="automation">
+                        <div class="work-title">
+                            <h3>Remote update system</h3>
+                            <span>IT operations</span>
+                        </div>
+                        <p>Fetches, verifies, downloads and runs system updates on remote machines without manual steps.</p>
+                        <p class="meta">Python · C · Shell</p>
+                    </li>
+                    <li class="work-item" data-category="automation">
+                        <div class="work-title">
+                            <h3>Network monitoring and alerts</h3>
+                            <span>IT operations</span>
+                        </div>
+                        <p>Watches device availability across a network and sends alerts when something goes down.</p>
+                        <p class="meta">Python · C · Shell</p>
+                    </li>
+                </ul>
+                <p class="work-count" id="work-count" role="status"></p>
+            </div>
+        </section>
+
+        <!-- Call to action -->
+        <section class="section contact cta-band">
+            <div class="container cta-inner">
+                <div>
+                    <h2>Have a similar problem?</h2>
+                    <p class="lead">Chances are we've solved something close to it. Let's talk about your project.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn btn-light">Book a consultation</a>
+                    <a class="btn btn-wa" data-whatsapp hidden target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.2 1.6 2.1 2.1.3.2.4.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.2 1.2-.6 1.5-.5.4-1.3.6-2.1.4-1.3-.3-2.7-1-3.9-2.2-1.4-1.4-2.2-3-2.4-4.1-.1-.8.1-1.5.4-1.9z"/></svg>WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="img/itmc-transparent.png" alt="ITMC" width="112" height="35">
+                <p>Software engineering and technology consulting. Family-based, from Chitré, Panama.</p>
+                <p class="footer-motto">Your success is our commitment.</p>
+            </div>
+            <nav aria-label="Footer">
+                <p class="footer-title">Company</p>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="work.html">Work</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div>
+                <p class="footer-title">Get in touch</p>
+                <a href="mailto:info@itmc.cloud">info@itmc.cloud</a>
+                <a data-whatsapp hidden target="_blank" rel="noopener">WhatsApp</a>
+                <span>Chitré, Panama</span>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span id="year">2026</span> ITMC Software Consulting and Technical Support</p>
+        </div>
+    </footer>
+
+    <a class="wa-float" data-whatsapp hidden target="_blank" rel="noopener" aria-label="Chat with ITMC on WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.2 1.6 2.1 2.1.3.2.4.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.2 1.2-.6 1.5-.5.4-1.3.6-2.1.4-1.3-.3-2.7-1-3.9-2.2-1.4-1.4-2.2-3-2.4-4.1-.1-.8.1-1.5.4-1.9z"/></svg>
+    </a>
+
+    <script src="js/functions.js"></script>
+</body>
+</html>
