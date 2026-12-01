@@ -2054,6 +2054,139 @@ h3 {
     margin-top: 32px;
 }
 
+/* Case studies */
+.case-facts {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-top: 40px;
+    border-top: 2px solid var(--navy);
+}
+
+.case-facts > div {
+    padding: 16px 20px 0 0;
+}
+
+.case-facts dt {
+    margin-bottom: 0.25rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--teal);
+}
+
+.case-facts dd {
+    font-weight: 500;
+    color: var(--navy);
+}
+
+.case-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 64px;
+    align-items: start;
+}
+
+.case-content > section + section {
+    margin-top: 56px;
+}
+
+.case-content h2 {
+    margin-bottom: 1rem;
+    font-size: clamp(1.5rem, 2.5vw, 1.875rem);
+}
+
+.case-content > section > p {
+    max-width: 40em;
+    font-size: 1.0625rem;
+    color: var(--ink-muted);
+}
+
+.case-content > section > p + p {
+    margin-top: 1rem;
+}
+
+.case-content .checklist {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+    gap: 0.75rem;
+    font-size: 1.0625rem;
+}
+
+.case-outcome {
+    padding: 32px;
+    background: var(--navy);
+    border-radius: 4px;
+}
+
+.case-outcome h2 {
+    color: #fff;
+}
+
+.case-content .case-outcome p {
+    max-width: none;
+    font-size: 1.125rem;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.case-aside {
+    position: sticky;
+    top: calc(var(--header-h) + 32px);
+    display: grid;
+    gap: 16px;
+    justify-items: start;
+    padding: 28px;
+    background: var(--paper-alt);
+    border-radius: 4px;
+}
+
+.case-aside p:not(.eyebrow) {
+    color: var(--ink-muted);
+}
+
+.case-aside .eyebrow {
+    margin-bottom: 0;
+}
+
+.case-cards {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* Cards on grey sections need a white surface so tags stay visible */
+.section-alt .group,
+.section-alt .solution-card:not(.solution-card-cta) {
+    background: var(--paper);
+}
+
+.case-cards .link-arrow {
+    margin-top: auto;
+    padding-top: 0.5rem;
+}
+
+.case-link {
+    display: inline-block;
+    margin-top: 0.75rem;
+    font-size: 0.9375rem;
+}
+
+/* QA page */
+.qa-for {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.qa-how-lead {
+    margin-top: 1rem;
+}
+
+.qa-deliverables {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+    gap: 0.9rem;
+    font-size: 1.0625rem;
+}
+
 /* Home: solution cards */
 .solution-cards {
     display: grid;
@@ -2168,6 +2301,23 @@ h3 {
 
     .solution-cards {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .case-body {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .case-aside {
+        position: static;
+    }
+
+    .case-facts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .case-facts > div {
+        padding-bottom: 12px;
     }
 
     .footer-grid {
@@ -2323,8 +2473,13 @@ h3 {
         padding: 20px 16px;
     }
 
-    .solution-cards {
+    .solution-cards,
+    .case-facts {
         grid-template-columns: 1fr;
+    }
+
+    .case-outcome {
+        padding: 24px 20px;
     }
 
     .wa-float {
