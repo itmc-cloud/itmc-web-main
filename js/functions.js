@@ -55,6 +55,99 @@ filterButtons.forEach((btn) => {
 
 if (workItems.length) applyFilter("all");
 
+/* Approach cycle: accessible tabs that auto-advance and loop back to the start */
+const cycle = document.getElementById("cycle");
+
+if (cycle) {
+    const track = cycle.querySelector(".cycle-track");
+    const nodes = [...cycle.querySelectorAll(".cycle-node")];
+    const panels = [...cycle.querySelectorAll(".cycle-panel")];
+    const STEP_MS = 6000;
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    // Progress bar shown while the cycle plays on its own
+    const timer = document.createElement("div");
+    timer.className = "cycle-timer";
+    timer.setAttribute("aria-hidden", "true");
+    timer.innerHTML = "<span></span>";
+    timer.style.setProperty("--cycle-duration", `${STEP_MS}ms`);
+    cycle.querySelector(".cycle-panels").after(timer);
+
+    let current = 0;
+    let autoplay = !reduceMotion;
+    let inView = false;
+    let paused = false;
+    let timeoutId = null;
+
+    function select(index, { focus = false } = {}) {
+        current = (index + nodes.length) % nodes.length;
+        nodes.forEach((node, i) => {
+            const active = i === current;
+            node.setAttribute("aria-selected", String(active));
+            node.tabIndex = active ? 0 : -1;
+            node.classList.toggle("is-done", i < current);
+        });
+        panels.forEach((panel, i) => {
+            panel.hidden = i !== current;
+        });
+        track.style.setProperty("--progress", current / (nodes.length - 1));
+        if (focus) nodes[current].focus();
+        schedule();
+    }
+
+    function stopTimer() {
+        clearTimeout(timeoutId);
+        timer.classList.remove("is-running");
+    }
+
+    function schedule() {
+        stopTimer();
+        if (!autoplay || !inView || paused) return;
+        void timer.offsetWidth; // restart the bar animation
+        timer.classList.add("is-running");
+        timeoutId = setTimeout(() => select(current + 1), STEP_MS);
+    }
+
+    function stopAutoplay() {
+        autoplay = false;
+        stopTimer();
+        timer.hidden = true;
+    }
+
+    nodes.forEach((node, i) => {
+        node.addEventListener("click", () => {
+            stopAutoplay();
+            select(i);
+        });
+    });
+
+    track.addEventListener("keydown", (event) => {
+        const keys = { ArrowRight: current + 1, ArrowLeft: current - 1, Home: 0, End: nodes.length - 1 };
+        if (!(event.key in keys)) return;
+        event.preventDefault();
+        stopAutoplay();
+        select(keys[event.key], { focus: true });
+    });
+
+    // Pause while the visitor is reading or interacting
+    cycle.addEventListener("mouseenter", () => { paused = true; stopTimer(); });
+    cycle.addEventListener("mouseleave", () => { paused = false; schedule(); });
+    cycle.addEventListener("focusin", () => { paused = true; stopTimer(); });
+    cycle.addEventListener("focusout", () => { paused = false; schedule(); });
+
+    // Only play while the section is on screen
+    if ("IntersectionObserver" in window) {
+        new IntersectionObserver((entries) => {
+            inView = entries[0].isIntersecting;
+            schedule();
+        }, { threshold: 0.4 }).observe(cycle);
+    }
+
+    if (reduceMotion) timer.hidden = true;
+    cycle.classList.add("is-enhanced");
+    select(0);
+}
+
 /* Footer year */
 const yearEl = document.getElementById("year");
 if (yearEl) yearEl.textContent = new Date().getFullYear();
