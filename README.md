@@ -86,10 +86,12 @@ To rebuild the Spanish pages you need **Python 3.8+** (standard library only).
    git checkout -b feature/short-description
    ```
 2. Edit the **English** pages (`*.html` in the root), `css/style.css` or `js/functions.js`.
-3. Rebuild the Spanish pages and translate any new text:
+3. Run the build. It rebuilds the Spanish pages, lists any new text to translate, and updates
+   the version tags on the CSS and JavaScript links (see *Browser and CDN caching* below):
    ```sh
    python tools/build_es.py build
    ```
+   **Always run it before committing**, even if you only changed CSS or JavaScript.
 4. Check the pages in a browser at desktop and phone widths, in both languages.
 5. Commit, push the branch, and open a pull request into `dev`. Vercel posts a preview link on the
    pull request so you can review the site before it goes live.
@@ -159,6 +161,13 @@ not both, or visits are counted twice.
 
 For Google search terms and clicks, add itmc.cloud to https://search.google.com/search-console and
 submit `https://itmc.cloud/sitemap.xml`.
+
+### Browser and CDN caching
+
+Hostinger's CDN and visitors' browsers keep CSS and JavaScript for up to 7 days. To make sure a
+change is picked up right away, every page links to them with a version tag based on the file's
+content, e.g. `css/style.css?v=4fe36e271e`. `python tools/build_es.py build` updates these tags
+automatically; if you forget to run it, visitors may keep seeing the old styles or scripts.
 
 ### Founder photo
 
