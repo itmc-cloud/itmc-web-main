@@ -1550,6 +1550,74 @@ h3 {
     border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
+/* Cookie notice (Google Analytics consent) */
+.consent {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    z-index: 95;
+    max-width: 420px;
+    padding: 20px;
+    font-size: 0.9375rem;
+    color: #fff;
+    background: var(--navy);
+    border-radius: 6px;
+    box-shadow: 0 10px 30px rgba(28, 27, 46, 0.3);
+}
+
+.consent-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.consent .btn {
+    border: 0;
+    font: inherit;
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+
+.btn-ghost {
+    color: #fff;
+    background: transparent;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+}
+
+.btn-ghost:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 24px;
+}
+
+.footer-link-button {
+    padding: 0;
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.footer-link-button:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+@media (max-width: 560px) {
+    .consent {
+        left: 12px;
+        right: 12px;
+        bottom: 84px;
+        max-width: none;
+    }
+}
+
 /* WhatsApp */
 .btn-wa {
     display: inline-flex;

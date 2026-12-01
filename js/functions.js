@@ -4,18 +4,9 @@ const CONTACT_EMAIL = "info@itmc.cloud";
 // While this is empty, every WhatsApp button on the site stays hidden.
 const WHATSAPP_NUMBER = "";
 
-// Cloudflare Web Analytics token (dash.cloudflare.com → Analytics & Logs → Web Analytics).
-// While this is empty, no analytics script is loaded. Cookie-free, no consent banner needed.
-const CLOUDFLARE_ANALYTICS_TOKEN = "";
-
-/* Visitor statistics: load Cloudflare Web Analytics on the live domain only */
-if (CLOUDFLARE_ANALYTICS_TOKEN && /(^|\.)itmc\.cloud$/.test(location.hostname)) {
-    const beacon = document.createElement("script");
-    beacon.defer = true;
-    beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
-    beacon.setAttribute("data-cf-beacon", JSON.stringify({ token: CLOUDFLARE_ANALYTICS_TOKEN }));
-    document.head.appendChild(beacon);
-}
+// Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX".
+// While this is empty, no analytics code and no cookie notice are shown.
+const GA_MEASUREMENT_ID = "";
 
 /* Interface text in English and Spanish, picked from <html lang> */
 const IS_SPANISH = document.documentElement.lang.toLowerCase().startsWith("es");
@@ -34,6 +25,11 @@ const T = IS_SPANISH
         timeline: "Inicio",
         whatsappOpened: "WhatsApp se abrió con su mensaje. Solo presione enviar.",
         emailOpened: (email) => `Se abrió un borrador de correo. Si no pasó nada, escríbanos directamente a ${email}.`,
+        consentLabel: "Aviso de cookies",
+        consentText: "Usamos cookies de Google Analytics para entender cómo se usa este sitio y mejorarlo. ¿Nos lo permite?",
+        accept: "Aceptar",
+        decline: "Rechazar",
+        cookieSettings: "Configuración de cookies",
     }
     : {
         greeting: "Hi ITMC, I'd like to talk about a project.",
@@ -49,12 +45,93 @@ const T = IS_SPANISH
         timeline: "Timeline",
         whatsappOpened: "WhatsApp opened with your message. Just press send.",
         emailOpened: (email) => `Email draft opened. If nothing happened, write to ${email} directly.`,
+        consentLabel: "Cookie notice",
+        consentText: "We use Google Analytics cookies to understand how this site is used and improve it. Is that OK with you?",
+        accept: "Accept",
+        decline: "Decline",
+        cookieSettings: "Cookie settings",
     };
 const WHATSAPP_GREETING = T.greeting;
 
 const whatsappDigits = WHATSAPP_NUMBER.replace(/\D/g, "");
 const whatsappLink = (text) =>
     `https://wa.me/${whatsappDigits}?text=${encodeURIComponent(text)}`;
+
+/* Google Analytics with consent: only loads on itmc.cloud, and only after the visitor accepts */
+const CONSENT_KEY = "itmc-analytics-consent";
+const isLiveSite = /(^|\.)itmc\.cloud$/.test(location.hostname);
+
+function readConsent() {
+    try {
+        return localStorage.getItem(CONSENT_KEY);
+    } catch (error) {
+        return null;
+    }
+}
+
+function saveConsent(value) {
+    try {
+        localStorage.setItem(CONSENT_KEY, value);
+    } catch (error) {
+        // Storage blocked (private mode): the choice only lasts for this page view
+    }
+}
+
+let analyticsLoaded = false;
+
+function loadAnalytics() {
+    if (analyticsLoaded) return;
+    analyticsLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function gtag() {
+        window.dataLayer.push(arguments);
+    };
+    window.gtag("js", new Date());
+    window.gtag("config", GA_MEASUREMENT_ID);
+    const script = document.createElement("script");
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_MEASUREMENT_ID)}`;
+    document.head.appendChild(script);
+}
+
+function showConsentBanner() {
+    if (document.querySelector(".consent")) return;
+    const banner = document.createElement("div");
+    banner.className = "consent";
+    banner.setAttribute("role", "region");
+    banner.setAttribute("aria-label", T.consentLabel);
+    banner.innerHTML = `
+        <p>${T.consentText}</p>
+        <div class="consent-actions">
+            <button type="button" class="btn btn-small" data-consent="granted">${T.accept}</button>
+            <button type="button" class="btn btn-small btn-ghost" data-consent="denied">${T.decline}</button>
+        </div>`;
+    banner.addEventListener("click", (event) => {
+        const choice = event.target.closest("[data-consent]");
+        if (!choice) return;
+        saveConsent(choice.dataset.consent);
+        if (choice.dataset.consent === "granted") loadAnalytics();
+        banner.remove();
+    });
+    document.body.appendChild(banner);
+}
+
+if (GA_MEASUREMENT_ID && isLiveSite) {
+    const consent = readConsent();
+    if (consent === "granted") loadAnalytics();
+    else if (consent !== "denied") showConsentBanner();
+
+    // "Cookie settings" link in the footer lets visitors change their choice
+    const footerBottom = document.querySelector(".footer-bottom");
+    if (footerBottom) {
+        const settings = document.createElement("button");
+        settings.type = "button";
+        settings.className = "footer-link-button";
+        settings.textContent = T.cookieSettings;
+        settings.addEventListener("click", showConsentBanner);
+        footerBottom.appendChild(settings);
+    }
+}
 
 /* WhatsApp buttons: fill in the link and show them once a number is set */
 if (whatsappDigits) {
