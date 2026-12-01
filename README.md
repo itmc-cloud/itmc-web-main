@@ -135,12 +135,25 @@ All settings are at the top of `js/functions.js`.
 |---|---|
 | `CONTACT_EMAIL` | Address the contact form writes to (`info@itmc.cloud`). Also update the `mailto:` links in the pages. |
 | `WHATSAPP_NUMBER` | WhatsApp number in international format, digits only (e.g. `50760000000`). While empty, every WhatsApp button stays hidden. |
+| `CLOUDFLARE_ANALYTICS_TOKEN` | Cloudflare Web Analytics token. While empty, no analytics script loads. It only runs on itmc.cloud, so previews and local testing aren't counted. |
 
 ### Contact form
 
 The project brief form on `contact.html` does not send data to a server. It writes a structured
 message and opens either the visitor's email app (to `CONTACT_EMAIL`) or WhatsApp (when
 `WHATSAPP_NUMBER` is set). No backend, database or third-party form service is involved.
+
+### Visitor statistics
+
+The site uses **Cloudflare Web Analytics** (free, cookie-free, no consent banner needed).
+
+1. Sign in at https://dash.cloudflare.com → **Analytics & Logs** → **Web Analytics** → **Add a site** → `itmc.cloud`.
+2. Copy the token from the snippet Cloudflare shows (`"token": "…"`).
+3. Paste it into `CLOUDFLARE_ANALYTICS_TOKEN` in `js/functions.js` and merge.
+
+Statistics (visitors, page views, top pages, countries, devices, referrers) then appear in the same
+Cloudflare dashboard. For Google search terms and clicks, add itmc.cloud to
+https://search.google.com/search-console and submit `https://itmc.cloud/sitemap.xml`.
 
 ### Founder photo
 

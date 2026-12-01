@@ -4,6 +4,19 @@ const CONTACT_EMAIL = "info@itmc.cloud";
 // While this is empty, every WhatsApp button on the site stays hidden.
 const WHATSAPP_NUMBER = "";
 
+// Cloudflare Web Analytics token (dash.cloudflare.com → Analytics & Logs → Web Analytics).
+// While this is empty, no analytics script is loaded. Cookie-free, no consent banner needed.
+const CLOUDFLARE_ANALYTICS_TOKEN = "";
+
+/* Visitor statistics: load Cloudflare Web Analytics on the live domain only */
+if (CLOUDFLARE_ANALYTICS_TOKEN && /(^|\.)itmc\.cloud$/.test(location.hostname)) {
+    const beacon = document.createElement("script");
+    beacon.defer = true;
+    beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    beacon.setAttribute("data-cf-beacon", JSON.stringify({ token: CLOUDFLARE_ANALYTICS_TOKEN }));
+    document.head.appendChild(beacon);
+}
+
 /* Interface text in English and Spanish, picked from <html lang> */
 const IS_SPANISH = document.documentElement.lang.toLowerCase().startsWith("es");
 const T = IS_SPANISH
