@@ -365,39 +365,45 @@ h3 {
     font-size: 1.0625rem;
 }
 
-/* Client relationship principles */
-.principles {
+/* Values */
+.values {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    border-top: 1px solid var(--line);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    border-top: 2px solid var(--navy);
 }
 
-.principles li {
-    padding: 32px 32px 32px 0;
-    border-bottom: 1px solid var(--line);
+.values li {
+    padding: 28px 24px 28px 0;
 }
 
-.principles li:nth-child(even) {
-    padding: 32px 0 32px 32px;
+.values li + li {
+    padding-left: 24px;
     border-left: 1px solid var(--line);
 }
 
-.principles h3 {
+.values svg {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 18px;
+    fill: none;
+    stroke: var(--teal);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: transform 0.3s ease, stroke 0.2s ease;
+}
+
+.values li:hover svg {
+    stroke: var(--navy);
+    transform: translateY(-3px);
+}
+
+.values h3 {
     margin-bottom: 0.5rem;
 }
 
-.principles h3::before {
-    content: "";
-    display: inline-block;
-    width: 10px;
-    height: 10px;
-    margin-right: 12px;
-    background: var(--sky);
-    border-radius: 2px;
-    transform: rotate(45deg) translateY(-2px);
-}
-
-.principles p {
+.values p {
+    font-size: 1rem;
     color: var(--ink-muted);
 }
 
@@ -1844,6 +1850,19 @@ h3 {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
+    .values {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .values li:nth-child(4) {
+        padding-left: 0;
+        border-left: 0;
+    }
+
+    .values li:nth-child(n + 4) {
+        border-top: 1px solid var(--line);
+    }
+
     /* Services page */
     .services-layout {
         grid-template-columns: 1fr;
@@ -1866,15 +1885,16 @@ h3 {
 }
 
 @media (max-width: 720px) {
-    .principles,
-    .qa-grid {
+    .qa-grid,
+    .values {
         grid-template-columns: 1fr;
     }
 
-    .principles li,
-    .principles li:nth-child(even) {
+    .values li,
+    .values li + li {
         padding: 24px 0;
         border-left: 0;
+        border-bottom: 1px solid var(--line);
     }
 
     .questions,
