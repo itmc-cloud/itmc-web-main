@@ -51,8 +51,7 @@ technology consulting company from Chitré, Panama.
 ├── docs/                   Project documentation (deployment, content guide)
 │
 ├── robots.txt              Search engine rules
-├── sitemap.xml             List of pages for search engines (English and Spanish)
-└── .htaccess               Hostinger/Apache settings (custom 404 page)
+└── sitemap.xml             List of pages for search engines (English and Spanish)
 ```
 
 The header, footer, call-to-action band and floating WhatsApp button are repeated in every page.

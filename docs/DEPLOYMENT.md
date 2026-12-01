@@ -35,14 +35,24 @@ There you can see the repository, the branch, the auto-deployment webhook, and d
 (Settings → Webhooks), so each push triggers two deployments. It is harmless, but one of them can be
 deleted.
 
-### Server settings
+### Server settings (.htaccess)
 
-`.htaccess` in the repository root is read by Hostinger's web server. It currently only sets the
-custom error page:
+Hostinger keeps its own `.htaccess` file in the website folder (`public_html`), with server settings
+such as the HTTPS redirect. **Do not add an `.htaccess` file to this repository**: Git refuses to
+overwrite the existing file on the server, the deployment fails, and *no* changes go live. This
+happened once (December 2026) and the file was removed from the repository to restore deployments.
+
+To change server settings (for example, to use `404.html` as the error page), edit `.htaccess` in
+hPanel → **File Manager** → `public_html`, and add for example:
 
 ```apache
 ErrorDocument 404 /404.html
 ```
+
+**If deployments stop updating the site:** open hPanel → **Git** and read the deployment log. An
+error like *"untracked working tree files would be overwritten by merge"* means a file in the
+repository conflicts with a file created directly on the server. Remove one of the two copies and
+deploy again.
 
 ## Vercel
 
