@@ -220,11 +220,9 @@
  "ITMC is a software engineering and technology consulting company that helps businesses solve technology problems through consulting, custom software, quality engineering, infrastructure, automation and ongoing technical support.": "ITMC es una empresa de ingeniería de software y consultoría tecnológica que ayuda a las empresas a resolver problemas tecnológicos mediante consultoría, software a la medida, ingeniería de calidad, infraestructura, automatización y soporte técnico continuo.",
  "Software engineering and technology consulting": "Ingeniería de software y consultoría tecnológica",
  "We study how your business works, then build what it needs.": "Estudiamos cómo funciona su negocio y construimos lo que necesita.",
- "ITMC helps businesses understand, build, improve, deploy and maintain software, from ERP and CRM systems to Android apps and AI-assisted automation. We start with your problem, choose the right technology, and stay to support it.": "ITMC ayuda a las empresas a entender, construir, mejorar, implementar y mantener software, desde sistemas ERP y CRM hasta apps Android y automatización con inteligencia artificial. Empezamos por su problema, elegimos la tecnología adecuada y nos quedamos para darle soporte.",
  "How we work": "Cómo trabajamos",
  "Projects delivered": "Proyectos entregados",
  "Solutions": "Soluciones",
- "Consulting, custom software, ERP, CRM, Android, AI": "Consultoría, software a la medida, ERP, CRM, Android, IA",
  "Industries": "Industrias",
  "Retail, pharma, healthcare, veterinary, labs, media, finance, nonprofits": "Comercio, farmacéutica, salud, veterinaria, laboratorios, medios, finanzas, organizaciones sin fines de lucro",
  "Our story, values and how we assure quality": "Nuestra historia, valores y cómo aseguramos la calidad",
@@ -609,5 +607,7 @@
  "Python · C · Shell": "Python · C · Shell",
  "Network monitoring and alerts": "Monitoreo de red y alertas",
  "Watches device availability across a network and sends alerts when something goes down.": "Vigila la disponibilidad de los dispositivos de una red y envía alertas cuando algo deja de responder.",
- "Chances are we've solved something close to it. Let's talk about your project.": "Lo más probable es que ya hayamos resuelto algo parecido. Hablemos de su proyecto."
+ "Chances are we've solved something close to it. Let's talk about your project.": "Lo más probable es que ya hayamos resuelto algo parecido. Hablemos de su proyecto.",
+ "ITMC helps businesses understand, build, improve, deploy and maintain software and IT solutions. We start with your problem, choose the right technology, and stay with you long after launch.": "ITMC ayuda a las empresas a entender, construir, mejorar, implementar y mantener software y soluciones de TI. Empezamos por su problema, elegimos la tecnología adecuada y seguimos con usted mucho después del lanzamiento.",
+ "Consulting, software engineering, QA, cloud, data and support": "Consultoría, ingeniería de software, QA, nube, datos y soporte"
 }
