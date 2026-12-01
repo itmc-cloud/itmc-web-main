@@ -135,7 +135,7 @@ All settings are at the top of `js/functions.js`.
 |---|---|
 | `CONTACT_EMAIL` | Address the contact form writes to (`info@itmc.cloud`). Also update the `mailto:` links in the pages. |
 | `WHATSAPP_NUMBER` | WhatsApp number in international format, digits only (e.g. `50760000000`). While empty, every WhatsApp button stays hidden. |
-| `GA_MEASUREMENT_ID` | Google Analytics 4 measurement ID (`G-…`). While empty, no analytics code or cookie notice appears. Only active on itmc.cloud, so previews and local testing aren't counted. |
+| `GOOGLE_TAG_ID` | Google Analytics 4 measurement ID (`G-EQ3M5H07B1`), or a Tag Manager container (`GTM-…`). While empty, no analytics code or cookie notice appears. Only active on itmc.cloud, so previews and local testing aren't counted. |
 
 ### Contact form
 
@@ -145,18 +145,18 @@ message and opens either the visitor's email app (to `CONTACT_EMAIL`) or WhatsAp
 
 ### Visitor statistics
 
-The site uses **Google Analytics 4**, loaded only after the visitor accepts the cookie notice
-(shown in English or Spanish to match the page). The choice is remembered in the browser, and a
-"Cookie settings" link in the footer lets visitors change it.
+The site uses **Google Analytics 4** (measurement ID `G-EQ3M5H07B1`), loaded only after the visitor
+accepts the cookie notice (shown in English or Spanish to match the page). The choice is remembered
+in the browser, and a "Cookie settings" link in the footer lets visitors change it.
 
-1. Go to https://analytics.google.com → **Admin** → **Create** → **Property** (name: ITMC website,
-   time zone: Panama, currency: USD).
-2. Choose **Web** as the platform, enter `https://itmc.cloud`, and create the stream.
-3. Copy the **Measurement ID** (it starts with `G-`).
-4. Paste it into `GA_MEASUREMENT_ID` in `js/functions.js` and merge.
+Statistics (visitors, page views, top pages, countries, devices, traffic sources) appear at
+https://analytics.google.com under **Reports**. Only visitors who accept cookies are counted.
+**Reports → Realtime** shows visits within seconds, which is useful to confirm it works.
 
-Statistics (visitors, page views, top pages, countries, devices, traffic sources) appear in
-Google Analytics under **Reports**. Only visitors who accept cookies are counted.
+**Google Tag Manager:** ITMC also has a container (`GTM-MCZK6L6T`). To manage tags from Tag Manager
+instead, put that ID in `GOOGLE_TAG_ID` and add a **Google Tag** with `G-EQ3M5H07B1` inside the
+container (trigger: Initialization – All Pages), then publish the container. Use one or the other,
+not both, or visits are counted twice.
 
 For Google search terms and clicks, add itmc.cloud to https://search.google.com/search-console and
 submit `https://itmc.cloud/sitemap.xml`.

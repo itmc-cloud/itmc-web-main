@@ -4,9 +4,9 @@ const CONTACT_EMAIL = "info@itmc.cloud";
 // While this is empty, every WhatsApp button on the site stays hidden.
 const WHATSAPP_NUMBER = "";
 
-// Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX".
+// Google tag ID: a Tag Manager container ("GTM-…") or a Google Analytics 4 ID ("G-…").
 // While this is empty, no analytics code and no cookie notice are shown.
-const GA_MEASUREMENT_ID = "";
+const GOOGLE_TAG_ID = "G-EQ3M5H07B1";
 
 /* Interface text in English and Spanish, picked from <html lang> */
 const IS_SPANISH = document.documentElement.lang.toLowerCase().startsWith("es");
@@ -86,11 +86,20 @@ function loadAnalytics() {
     window.gtag = function gtag() {
         window.dataLayer.push(arguments);
     };
-    window.gtag("js", new Date());
-    window.gtag("config", GA_MEASUREMENT_ID);
+    const id = encodeURIComponent(GOOGLE_TAG_ID);
     const script = document.createElement("script");
     script.async = true;
-    script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_MEASUREMENT_ID)}`;
+
+    if (GOOGLE_TAG_ID.startsWith("GTM-")) {
+        // Google Tag Manager: the GA4 tag is configured inside the container
+        window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+        script.src = `https://www.googletagmanager.com/gtm.js?id=${id}`;
+    } else {
+        // Google Analytics 4 directly
+        window.gtag("js", new Date());
+        window.gtag("config", GOOGLE_TAG_ID);
+        script.src = `https://www.googletagmanager.com/gtag/js?id=${id}`;
+    }
     document.head.appendChild(script);
 }
 
@@ -116,7 +125,7 @@ function showConsentBanner() {
     document.body.appendChild(banner);
 }
 
-if (GA_MEASUREMENT_ID && isLiveSite) {
+if (GOOGLE_TAG_ID && isLiveSite) {
     const consent = readConsent();
     if (consent === "granted") loadAnalytics();
     else if (consent !== "denied") showConsentBanner();
