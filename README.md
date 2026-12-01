@@ -1,54 +1,173 @@
 # ITMC Website
 
-Static marketing site for ITMC Software Consulting.
+Marketing website for **ITMC Software Consulting and Technical Support**, a software engineering and
+technology consulting company from Chitré, Panama.
 
-## Structure
+- **Live site:** https://itmc.cloud
+- **Languages:** English (root) and Spanish (`es/`)
+- **Stack:** plain HTML, CSS and JavaScript. No framework, no build step for the English site.
 
-- `index.html` – home: overview, solutions, approach, featured work, industries
-- `about.html` – what is ITMC, our story, values, quality assurance
-- `services.html` – six service areas, consulting detail, engagement models, technology
-- `work.html` – all projects with filters
-- `contact.html` – project brief form, email and WhatsApp, FAQ
-- `qa.html` – QA as a Service
-- `case-*.html` – case studies (laboratory system, custom ERP, earthquake detection network)
-- `es/` – Spanish version of every page (generated, do not edit by hand)
-- `i18n/es.json` – English to Spanish translations used to build `es/`
-- `tools/build_es.py` – builds the Spanish pages
-- `css/style.css` – all styles; brand colors are variables at the top
-- `js/functions.js` – menu, WhatsApp setup, project filter, approach cycle, services side menu, contact form
-- `img/` – logo files
-- `doc/` – source content for services and projects
+> **Important:** the `dev` branch is deployed to https://itmc.cloud automatically.
+> Anything merged or pushed to `dev` is live within seconds. Work on a separate branch and open a
+> pull request. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
-Header, footer and WhatsApp button are repeated in each page; update all five when changing them.
+---
+
+## Contents
+
+- [Project structure](#project-structure)
+- [Run locally](#run-locally)
+- [Making changes](#making-changes)
+- [Spanish version](#spanish-version)
+- [Configuration](#configuration)
+- [Deployment](#deployment)
+- [Further documentation](#further-documentation)
+
+---
+
+## Project structure
+
+```
+.
+├── index.html              Home: overview, solutions, approach, featured work, industries
+├── about.html              What is ITMC, our story, values, quality assurance
+├── services.html           Six service areas, consulting, engagement models, technology
+├── qa.html                 QA as a Service
+├── work.html               All projects (filterable) and case study cards
+├── case-laboratory.html    Case study: laboratory management system
+├── case-erp.html           Case study: custom ERP
+├── case-earthquake.html    Case study: earthquake detection network
+├── contact.html            Project brief form (email / WhatsApp), contact details, FAQ
+├── 404.html                Bilingual "page not found" page
+│
+├── es/                     Spanish version of every page (GENERATED, do not edit by hand)
+├── i18n/es.json            English → Spanish translations used to build es/
+├── tools/build_es.py       Builds the Spanish pages
+│
+├── css/style.css           All styles; brand colors and fonts are variables at the top
+├── js/functions.js         Menu, WhatsApp, project filter, approach cycle, contact form, ES/EN text
+├── img/                    Logo files
+├── doc/                    Source notes for services and projects (not published as pages)
+├── docs/                   Project documentation (deployment, content guide)
+│
+├── robots.txt              Search engine rules
+├── sitemap.xml             List of pages for search engines (English and Spanish)
+└── .htaccess               Hostinger/Apache settings (custom 404 page)
+```
+
+The header, footer, call-to-action band and floating WhatsApp button are repeated in every page.
+When you change one of them, change it in all English pages, then rebuild the Spanish pages.
+
+---
 
 ## Run locally
 
-No build step. Open `index.html` in a browser, or serve the folder:
+No installation is needed. Open `index.html` in a browser, or serve the folder so links behave
+exactly like on the live site:
 
 ```sh
+# Option 1: Node.js
 npx serve .
+
+# Option 2: Python
+python -m http.server 8000
 ```
+
+Then open http://localhost:3000 (Node) or http://localhost:8000 (Python).
+
+To rebuild the Spanish pages you need **Python 3.8+** (standard library only).
+
+---
+
+## Making changes
+
+1. Create a branch from `dev`:
+   ```sh
+   git checkout dev && git pull
+   git checkout -b feature/short-description
+   ```
+2. Edit the **English** pages (`*.html` in the root), `css/style.css` or `js/functions.js`.
+3. Rebuild the Spanish pages and translate any new text:
+   ```sh
+   python tools/build_es.py build
+   ```
+4. Check the pages in a browser at desktop and phone widths, in both languages.
+5. Commit, push the branch, and open a pull request into `dev`. Vercel posts a preview link on the
+   pull request so you can review the site before it goes live.
+6. Merging the pull request publishes the site to https://itmc.cloud.
+
+Details and conventions: [CONTRIBUTING.md](CONTRIBUTING.md).
+How to add a project, case study, FAQ entry and more: [docs/CONTENT_GUIDE.md](docs/CONTENT_GUIDE.md).
+
+---
 
 ## Spanish version
 
-The Spanish pages in `es/` are generated from the English pages. After changing any English page:
+The Spanish pages in `es/` are generated from the English pages and `i18n/es.json`.
+**Never edit files in `es/` directly**; they are overwritten on every build.
 
 ```sh
-python tools/build_es.py build
+python tools/build_es.py build     # regenerate es/*.html
+python tools/build_es.py extract   # optional: list every translatable string (i18n/strings-en.json)
 ```
 
-The script lists any new text that has no translation yet (it stays in English until you add it).
-Add those lines to `i18n/es.json` and run the build again. Interface messages in
-`js/functions.js` (form feedback, project count) have English and Spanish versions in the `T` object.
+When English text changes, `build` prints every string that has no translation yet. Those strings
+appear in English on the Spanish site until you add them to `i18n/es.json`:
 
-## WhatsApp
+```json
+{
+  "English text exactly as it appears": "Texto en español"
+}
+```
 
-Set `WHATSAPP_NUMBER` at the top of `js/functions.js` (international format, e.g. `50760000000`).
-While it is empty, all WhatsApp buttons stay hidden.
+Translation style: formal Spanish (*usted*), Panama. Brand and technology names stay in English.
 
-## Contact form
+Interface messages generated by JavaScript (form feedback, project counter, WhatsApp greeting) are
+in the `T` object near the top of `js/functions.js`, with both languages.
 
-The "project brief" form does not send anything to a server. It builds a message
-and opens either the visitor's email app (to `info@itmc.cloud`) or WhatsApp. To change
-the address, update `CONTACT_EMAIL` in `js/functions.js` and the `mailto:` links
-in every page.
+---
+
+## Configuration
+
+All settings are at the top of `js/functions.js`.
+
+| Setting | Purpose |
+|---|---|
+| `CONTACT_EMAIL` | Address the contact form writes to (`info@itmc.cloud`). Also update the `mailto:` links in the pages. |
+| `WHATSAPP_NUMBER` | WhatsApp number in international format, digits only (e.g. `50760000000`). While empty, every WhatsApp button stays hidden. |
+
+### Contact form
+
+The project brief form on `contact.html` does not send data to a server. It writes a structured
+message and opens either the visitor's email app (to `CONTACT_EMAIL`) or WhatsApp (when
+`WHATSAPP_NUMBER` is set). No backend, database or third-party form service is involved.
+
+### Founder photo
+
+The "Our story" section on `about.html` shows an avatar placeholder. To use a photo, save it as
+`img/founder.jpg` (square, at least 200×200 px) and replace the placeholder as described in the
+comment next to it.
+
+---
+
+## Deployment
+
+| Service | Trigger | Purpose |
+|---|---|---|
+| **Hostinger** (itmc.cloud) | Push to `dev` (GitHub webhook) | Live website |
+| **Vercel** | Every push / pull request | Preview links for review; production build of `dev` |
+| **GitHub Pages** | Push to `dev` | Secondary copy of the site |
+
+Full explanation, rollback steps and recommendations: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+
+---
+
+## Further documentation
+
+- [CONTRIBUTING.md](CONTRIBUTING.md): branches, commits, pull requests, review checklist
+- [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md): how the site is published and how to roll back
+- [docs/CONTENT_GUIDE.md](docs/CONTENT_GUIDE.md): editing content, content rules, adding pages
+
+---
+
+© ITMC Software Consulting and Technical Support. All rights reserved.

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /i18n/
+Disallow: /doc/
+Disallow: /docs/
+
+Sitemap: https://itmc.cloud/sitemap.xml

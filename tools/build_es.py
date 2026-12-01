@@ -17,7 +17,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGES = sorted(p.name for p in ROOT.glob("*.html"))
+PAGES = sorted(p.name for p in ROOT.glob("*.html") if p.name != "404.html")  # 404 is bilingual
 TRANSLATIONS = ROOT / "i18n" / "es.json"
 STRINGS_OUT = ROOT / "i18n" / "strings-en.json"
 
