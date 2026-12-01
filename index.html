@@ -1,140 +1,701 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title>ITMC - Software Consulting</title>
-        <meta name="description" content="ITMC Software Consulting - Custom software solutions, web development, and IT consulting services">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="css/style.css">
-    </head>
-    <body>
-        <!-- Navigation -->
-        <nav>
-            <img src="/img/itmc-transparent.png" alt="ITMC Logo">
-            <ul class="nav-links">
-                <li><a href="#services">Services</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="hamburger">
-                <div></div>
-                <div></div>
-                <div></div>
-            </div>
-        </nav>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ITMC Software Consulting</title>
+    <meta name="description" content="ITMC is a technology consultancy. We analyze how your business works, recommend the right solution, and deliver it: ERP systems, Android apps, AI automation and custom software.">
+    <meta name="theme-color" content="#23223d">
+    <meta property="og:title" content="ITMC Software Consulting">
+    <meta property="og:description" content="Technology consulting and delivery: ERP, Android, AI and custom software, with a long-term partner behind it.">
+    <meta property="og:image" content="img/itmc.png">
+    <link rel="icon" type="image/png" href="img/itmc-transparent.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
 
-        <!-- Hero Section -->
-        <section class="hero-section">
-            <div class="hero-content">
-                <h1>ITMC Software Consulting</h1>
-                <p>Custom software solutions tailored to your business needs</p>
-            </div>
-        </section>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="ITMC home">
+                <img src="img/itmc-transparent.png" alt="ITMC" width="112" height="35">
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span class="sr-only">Menu</span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+            <nav id="site-nav" class="site-nav">
+                <a href="#solutions">Solutions</a>
+                <a href="#consulting">Consulting</a>
+                <a href="#work">Work</a>
+                <a href="#about">About</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact" class="btn btn-small">Book a consultation</a>
+            </nav>
+        </div>
+    </header>
 
-        <!-- About Section -->
-        <section id="about" class="about-section">
-            <div class="about-content">
-                <h2>Our Commitment</h2>
-                <p>At ITMC Software Consulting, our clients are at the heart of everything we do. We prioritize their needs above all else, striving to offer personalized support tailored to their unique requirements. Our goal is simple: to provide the highest quality products coupled with individualized attention, ensuring that each client receives the care and assistance they deserve.</p>
-            </div>
-        </section>
-
-        <!-- Services Section -->
-        <section id="services" class="service-section">
-            <h2 class="center-text-title">Our Services</h2>
-            <p class="center-text-title">Comprehensive solutions for your software needs</p>
-            <div class="service-box">
-                <div class="service-item">
-                    <i class="gg-code-slash centerElement upspace"></i>
-                    <div class="text-box">
-                        <h5 class="text-center">Custom Software Development</h5>
-                        <p class="text-justify">Web applications, mobile apps, and desktop solutions tailored to your specific requirements</p>
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero" id="top">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">Technology consulting</p>
+                    <h1>We study how your business works, then build what it needs.</h1>
+                    <p class="lead">ITMC works alongside your team to find what's slowing you down, recommend the right approach, and deliver it, from ERP systems and Android apps to AI-assisted automation. We stay involved after launch.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn">Book a consultation</a>
+                        <a href="#consulting" class="link-arrow">How we work</a>
                     </div>
                 </div>
-                <div class="service-item">
-                    <i class="gg-chart centerElement upspace"></i>
-                    <div class="text-box">
-                        <h5 class="text-center">IT Consulting</h5>
-                        <p class="text-justify">Strategic technology guidance to help your business grow and optimize operations</p>
+                <dl class="hero-facts">
+                    <div>
+                        <dt>Projects delivered</dt>
+                        <dd>21</dd>
                     </div>
+                    <div>
+                        <dt>Solutions</dt>
+                        <dd>Consulting, custom software, ERP, CRM, Android, AI</dd>
+                    </div>
+                    <div>
+                        <dt>Industries</dt>
+                        <dd>Retail, pharma, healthcare, veterinary, labs, media, finance, nonprofits</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Client relationship -->
+        <section id="partnership" class="section">
+            <div class="container">
+                <div class="section-head section-head-split">
+                    <div>
+                        <p class="eyebrow">Working with us</p>
+                        <h2>A partner, not a vendor</h2>
+                    </div>
+                    <p class="lead">Good software comes from understanding the business behind it. We keep our client list small so every client gets direct attention from the people doing the work.</p>
                 </div>
-                <div class="service-item">
-                    <i class="gg-ethernet centerElement upspace"></i>
-                    <div class="text-box">
-                        <h5 class="text-center">Infrastructure & Networking</h5>
-                        <p class="text-justify">Server setup, cloud deployment, and network infrastructure management</p>
-                    </div>
+                <ul class="principles">
+                    <li>
+                        <h3>Your business comes first</h3>
+                        <p>We start by learning how your team works and what you're trying to achieve. Technology choices follow from that, never the other way around.</p>
+                    </li>
+                    <li>
+                        <h3>Clear communication</h3>
+                        <p>We explain options, costs and trade-offs in plain language, so you can make decisions with confidence and always know where your project stands.</p>
+                    </li>
+                    <li>
+                        <h3>One team, start to finish</h3>
+                        <p>The people who analyze your needs are the same people who build and support the solution. Nothing gets lost in hand-offs.</p>
+                    </li>
+                    <li>
+                        <h3>Here for the long term</h3>
+                        <p>Launch is not the end. We keep improving your systems as your business grows and stay available when you need help.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Solutions -->
+        <section id="solutions" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Solutions</p>
+                    <h2>What we bring to your business</h2>
                 </div>
-                <div class="service-item">
-                    <i class="gg-support centerElement upspace"></i>
-                    <div class="text-box">
-                        <h5 class="text-center">Technical Support</h5>
-                        <p class="text-justify">Ongoing maintenance and support for all your software systems</p>
+                <ol class="service-list">
+                    <li class="service">
+                        <h3>Technology consulting</h3>
+                        <div>
+                            <p>An independent look at how your business runs and the systems behind it. You get a clear diagnosis, practical recommendations and a plan you can act on, with us or on your own.</p>
+                            <p class="meta">Process analysis · Systems assessment · Technology selection · Roadmaps · Code and architecture reviews</p>
+                        </div>
+                    </li>
+                    <li class="service">
+                        <h3>Custom software development</h3>
+                        <div>
+                            <p>When no product fits the way you work, we build one. Web, desktop and mobile software designed around your processes, owned by you, and built to grow with your business.</p>
+                            <p class="meta">Web applications · Desktop apps · Client portals · SaaS products · APIs and integrations</p>
+                        </div>
+                    </li>
+                    <li class="service">
+                        <h3>ERP systems</h3>
+                        <div>
+                            <p>One system for sales, inventory, purchasing, employees and reporting, so every department works from the same data instead of separate spreadsheets.</p>
+                            <p class="meta">Sales and invoicing · Inventory · Purchasing · Staff management · Reports and dashboards</p>
+                        </div>
+                    </li>
+                    <li class="service">
+                        <h3>CRM and client management</h3>
+                        <div>
+                            <p>A complete history of every client in one place: contact details, purchases, records, notes and follow-ups, so your team knows who to call and when.</p>
+                            <p class="meta">Client records · Purchase history · Follow-up reminders · Sales pipeline · Client reports</p>
+                        </div>
+                    </li>
+                    <li class="service">
+                        <h3>Booking and scheduling systems</h3>
+                        <div>
+                            <p>Online appointments, calendars and follow-up controls for clinics, laboratories, veterinarians and any business that runs on a schedule.</p>
+                            <p class="meta">Online booking · Staff calendars · Patient and client records · Reminders · Follow-up controls</p>
+                        </div>
+                    </li>
+                    <li class="service">
+                        <h3>Android and mobile apps</h3>
+                        <div>
+                            <p>Native Android apps for your customers or your field team, connected to your existing systems so data stays in sync wherever people work.</p>
+                            <p class="meta">Customer apps · Field and sales apps · Offline mode · Push notifications · Device sensors</p>
+                        </div>
+                    </li>
+                    <li class="service">
+                        <h3>AI and automation</h3>
+                        <div>
+                            <p>We help you find where AI genuinely saves time, check whether it's feasible, and build it into your daily operations, alongside the scripts and scheduled jobs that remove repetitive work.</p>
+                            <p class="meta">AI assessment · AI agents and assistants · Chatbots · Document and data processing · Workflow automation</p>
+                        </div>
+                    </li>
+                    <li class="service">
+                        <h3>Streaming and media solutions</h3>
+                        <div>
+                            <p>Live audio and video for radio stations, churches and events: streaming servers, mobile players, camera-to-social pipelines and on-screen graphics.</p>
+                            <p class="meta">Radio streaming · Live video to Facebook and Instagram · Media servers · Broadcast overlays · Radio data links</p>
+                        </div>
+                    </li>
+                    <li class="service">
+                        <h3>Websites and e-commerce</h3>
+                        <div>
+                            <p>Company websites, product catalogs and online stores that your own team can update, with inquiry forms and admin panels built in.</p>
+                            <p class="meta">Company sites · Online stores · Product catalogs · Portfolios · Content management</p>
+                        </div>
+                    </li>
+                    <li class="service">
+                        <h3>Support, infrastructure and networks</h3>
+                        <div>
+                            <p>We keep your systems secure, up to date and running, whether we built them or inherited them, and monitor your servers and network so problems are caught early.</p>
+                            <p class="meta">Maintenance · Security updates · Network monitoring · Linux and Docker hosting · Training</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Consulting -->
+        <section id="consulting" class="section">
+            <div class="container">
+                <div class="section-head section-head-split">
+                    <div>
+                        <p class="eyebrow">Consulting</p>
+                        <h2>From analysis to solution</h2>
                     </div>
+                    <p class="lead">Many problems that look like technology problems are really process problems. We look at both before recommending anything, so you invest in what will actually make a difference.</p>
+                </div>
+                <ol class="steps">
+                    <li class="step">
+                        <h3>Analyze</h3>
+                        <p>We meet your team, map how work flows today, review your current tools and data, and identify where time and money are being lost.</p>
+                    </li>
+                    <li class="step">
+                        <h3>Recommend</h3>
+                        <p>You receive a written report with our findings, options compared side by side, estimated costs and a recommended path.</p>
+                    </li>
+                    <li class="step">
+                        <h3>Deliver</h3>
+                        <p>We build the chosen solution in short cycles, with regular demos so you see progress and can adjust priorities early.</p>
+                    </li>
+                    <li class="step">
+                        <h3>Support and improve</h3>
+                        <p>We handle launch, data migration and training, then keep refining the solution as your needs change.</p>
+                    </li>
+                </ol>
+                <div class="deliverables">
+                    <p class="eyebrow">What a consulting engagement gives you</p>
+                    <ul class="checklist checklist-columns">
+                        <li>A map of your current processes and systems</li>
+                        <li>The main bottlenecks and their cost to the business</li>
+                        <li>Options compared, including off-the-shelf tools</li>
+                        <li>Where AI and automation can realistically help</li>
+                        <li>A prioritized roadmap with estimates</li>
+                        <li>Recommendations you can carry out with any team</li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- Projects Section -->
-        <section id="projects" class="projects-section">
-            <h2 class="center-text-title">Our Previous Work</h2>
-            <p class="center-text-title">Delivering quality solutions across various industries</p>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <h3>ERCLab 2.1</h3>
-                    <p class="project-type">Custom Laboratory System</p>
-                    <p>Web-based system to manage laboratory appointments, process workflow, and user interface for clients</p>
-                    <div class="tech-stack">HTML • CSS • JavaScript • PHP • MySQL</div>
+        <!-- Work -->
+        <section id="work" class="section section-alt">
+            <div class="container">
+                <div class="section-head section-head-split">
+                    <div>
+                        <p class="eyebrow">Work</p>
+                        <h2>What we've built</h2>
+                        <p class="section-note">Client names are kept confidential. Project details are available on request.</p>
+                    </div>
+                    <div class="filters" role="group" aria-label="Filter projects">
+                        <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
+                        <button type="button" class="filter" data-filter="web" aria-pressed="false">Web &amp; SaaS</button>
+                        <button type="button" class="filter" data-filter="business" aria-pressed="false">Business systems</button>
+                        <button type="button" class="filter" data-filter="mobile" aria-pressed="false">Android</button>
+                        <button type="button" class="filter" data-filter="media" aria-pressed="false">Media &amp; radio</button>
+                        <button type="button" class="filter" data-filter="sites" aria-pressed="false">Websites</button>
+                        <button type="button" class="filter" data-filter="automation" aria-pressed="false">Automation</button>
+                    </div>
                 </div>
-                <div class="project-card">
-                    <h3>Safe24 1.2</h3>
-                    <p class="project-type">SaaS for Financial Tracking</p>
-                    <p>Web app to track income, expenses, generate balances, and produce financial reports</p>
-                    <div class="tech-stack">React • Tailwind • Express • PostgreSQL</div>
+
+                <ul class="work-list" id="work-list">
+                    <li class="work-item" data-category="web">
+                        <div class="work-title">
+                            <h3>Laboratory management system</h3>
+                            <span>Clinical laboratory</span>
+                        </div>
+                        <p>Appointment booking, sample workflow tracking and a portal where patients follow their appointments.</p>
+                        <p class="meta">PHP · MySQL · JavaScript</p>
+                    </li>
+                    <li class="work-item" data-category="web">
+                        <div class="work-title">
+                            <h3>Appointment booking system</h3>
+                            <span>Medical clinic</span>
+                        </div>
+                        <p>Online booking for a doctor's practice: patients choose a service and time slot, and the clinic manages its daily schedule in one place.</p>
+                        <p class="meta">React · PostgreSQL · CSS</p>
+                    </li>
+                    <li class="work-item" data-category="web">
+                        <div class="work-title">
+                            <h3>Financial tracking platform</h3>
+                            <span>SaaS product</span>
+                        </div>
+                        <p>Income and expense tracking with running balances and exportable financial reports.</p>
+                        <p class="meta">React · Tailwind · Express · PostgreSQL</p>
+                    </li>
+                    <li class="work-item" data-category="web">
+                        <div class="work-title">
+                            <h3>Online store with admin panel</h3>
+                            <span>Window blinds retailer</span>
+                        </div>
+                        <p>Product sales online, with an admin panel where staff manage the catalog and incoming orders.</p>
+                        <p class="meta">Python · SQLite</p>
+                    </li>
+                    <li class="work-item" data-category="business">
+                        <div class="work-title">
+                            <h3>Custom ERP</h3>
+                            <span>Retail business</span>
+                        </div>
+                        <p>Sales, inventory, purchasing, clients and staff managed in one system, with reporting across all of them.</p>
+                        <p class="meta">PHP · MySQL · JavaScript</p>
+                    </li>
+                    <li class="work-item" data-category="business">
+                        <div class="work-title">
+                            <h3>Desktop CRM</h3>
+                            <span>Small business</span>
+                        </div>
+                        <p>Windows and macOS application for managing clients and their purchase history.</p>
+                        <p class="meta">C · Python · SQLite</p>
+                    </li>
+                    <li class="work-item" data-category="business">
+                        <div class="work-title">
+                            <h3>Veterinary patient management</h3>
+                            <span>Veterinary professional</span>
+                        </div>
+                        <p>Keeps a complete record for each animal and its owner, with a calendar for notes, scheduled check-ups and follow-up controls so no treatment is missed.</p>
+                        <p class="meta">Patient records · Calendar · Follow-up reminders</p>
+                    </li>
+                    <li class="work-item" data-category="mobile">
+                        <div class="work-title">
+                            <h3>Android radio player</h3>
+                            <span>Radio station</span>
+                        </div>
+                        <p>Native Android app that connects to the station's audio streaming server so listeners can tune in live from their phones.</p>
+                        <p class="meta">Android · Audio streaming</p>
+                    </li>
+                    <li class="work-item" data-category="mobile">
+                        <div class="work-title">
+                            <h3>Earthquake detection network</h3>
+                            <span>Research prototype</span>
+                        </div>
+                        <p>Experimental Android app that turns phones into sensor nodes. Each device reads its motion sensors and sends data to a Firebase server; when shaking is detected, the other nodes receive an alert. Includes reports of recorded events.</p>
+                        <p class="meta">Android · Firebase · Device sensors · Push notifications</p>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>Radio streaming platform</h3>
+                            <span>Online radio station</span>
+                        </div>
+                        <p>Live-streaming website, Android app and the Docker-based media server behind both.</p>
+                        <p class="meta">React · Vite · Android · Docker</p>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>Live video streaming pipeline</h3>
+                            <span>Live broadcast production</span>
+                        </div>
+                        <p>Takes live feeds from video cameras, processes them, and streams the result to online platforms such as Facebook and Instagram, so an event can go live on several channels at once.</p>
+                        <p class="meta">Camera capture · Video encoding · Multi-platform streaming</p>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>Digital radio messaging app</h3>
+                            <span>VHF/UHF radio communication</span>
+                        </div>
+                        <p>Encodes and decodes text as audio so it can be sent over handheld radios such as Baofeng and other VHF/UHF equipment. Supports several modulation techniques and can also transmit images over the same audio link.</p>
+                        <p class="meta">Digital signal processing · Audio modulation · Image transmission</p>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>Live broadcast overlays</h3>
+                            <span>Streaming production</span>
+                        </div>
+                        <p>OBS plug-in for real-time lower-third graphics with live text updates and animations.</p>
+                        <p class="meta">JavaScript · Python · CSS</p>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>Worship presentation system</h3>
+                            <span>Church</span>
+                        </div>
+                        <p>Back-end service and web interface for running OpenLP presentations during live services.</p>
+                        <p class="meta">React · Node.js · SQLite</p>
+                    </li>
+                    <li class="work-item" data-category="sites">
+                        <div class="work-title">
+                            <h3>Community website</h3>
+                            <span>Church</span>
+                        </div>
+                        <p>Event schedules, announcements, sermon media and contact forms for a religious organization.</p>
+                        <p class="meta">React · Tailwind</p>
+                    </li>
+                    <li class="work-item" data-category="sites">
+                        <div class="work-title">
+                            <h3>Blog and online store</h3>
+                            <span>Content publisher</span>
+                        </div>
+                        <p>WordPress site combining a blog with product sales, managed by the client's own team.</p>
+                        <p class="meta">WordPress</p>
+                    </li>
+                    <li class="work-item" data-category="sites">
+                        <div class="work-title">
+                            <h3>Product catalog website</h3>
+                            <span>Window blinds company</span>
+                        </div>
+                        <p>Online catalog of products with an inquiry system that sends requests straight to the sales team.</p>
+                        <p class="meta">HTML · CSS · JavaScript</p>
+                    </li>
+                    <li class="work-item" data-category="sites">
+                        <div class="work-title">
+                            <h3>Art portfolio website</h3>
+                            <span>Graphic designer</span>
+                        </div>
+                        <p>Portfolio site presenting a graphic artist's work in a clean gallery that keeps the focus on the artwork.</p>
+                        <p class="meta">Portfolio · Gallery</p>
+                    </li>
+                    <li class="work-item" data-category="automation">
+                        <div class="work-title">
+                            <h3>File integrity automation</h3>
+                            <span>IT operations</span>
+                        </div>
+                        <p>Scheduled Linux job that counts, orders and verifies files across servers over SSH.</p>
+                        <p class="meta">Linux · SSH · Shell</p>
+                    </li>
+                    <li class="work-item" data-category="automation">
+                        <div class="work-title">
+                            <h3>Remote update system</h3>
+                            <span>IT operations</span>
+                        </div>
+                        <p>Fetches, verifies, downloads and runs system updates on remote machines without manual steps.</p>
+                        <p class="meta">Python · C · Shell</p>
+                    </li>
+                    <li class="work-item" data-category="automation">
+                        <div class="work-title">
+                            <h3>Network monitoring and alerts</h3>
+                            <span>IT operations</span>
+                        </div>
+                        <p>Watches device availability across a network and sends alerts when something goes down.</p>
+                        <p class="meta">Python · C · Shell</p>
+                    </li>
+                </ul>
+                <p class="work-count" id="work-count" role="status"></p>
+            </div>
+        </section>
+
+        <!-- Industries -->
+        <section id="industries" class="section">
+            <div class="container">
+                <div class="section-head section-head-split">
+                    <div>
+                        <p class="eyebrow">Industries</p>
+                        <h2>Who we've helped</h2>
+                    </div>
+                    <p class="lead">Every industry runs differently. Having worked across many of them, we can usually recognize your problem quickly and suggest what has worked elsewhere.</p>
                 </div>
-                <div class="project-card">
-                    <h3>InfinityPanama</h3>
-                    <p class="project-type">Online Radio Platform</p>
-                    <p>Streaming site for digital radio with live broadcast, mobile app, and media server infrastructure</p>
-                    <div class="tech-stack">React • Vite • Android • Docker</div>
+                <ul class="industry-grid">
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16l1 5H3z"/><path d="M5 9v11h14V9"/><path d="M10 20v-5h4v5"/></svg>
+                        <span>Retail and stores</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-45 12 12)"/><path d="M10 10l4 4"/></svg>
+                        <span>Pharmaceutical</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg>
+                        <span>Healthcare and veterinary</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6"/><path d="M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>
+                        <span>Scientific laboratories</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v4M10 4h4"/><path d="M5 21V11l7-5 7 5v10"/><path d="M3 21h18"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/></svg>
+                        <span>Churches and nonprofits</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg>
+                        <span>Entertainment</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="1.5"/><path d="M8.5 6.5a5 5 0 0 0 0 7M15.5 6.5a5 5 0 0 1 0 7M5.6 3.6a9 9 0 0 0 0 12.8M18.4 3.6a9 9 0 0 1 0 12.8"/><path d="M12 11.5L9 21M12 11.5l3 9.5"/></svg>
+                        <span>Radio and broadcasting</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/><path d="M3 13h18"/></svg>
+                        <span>Business services</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="M5 16l4-4 3 3 6-7"/><path d="M14 8h4v4"/></svg>
+                        <span>Finance and money management</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="6" rx="1"/><rect x="4" y="14" width="16" height="6" rx="1"/><path d="M8 7h.01M8 17h.01"/></svg>
+                        <span>IT systems</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5l-5.6 5.6M12 12l5.6 5.6"/></svg>
+                        <span>Networks</span>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg>
+                        <span>Automation</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Engagement models -->
+        <section id="engagements" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Engagements</p>
+                    <h2>Ways to work together</h2>
                 </div>
-                <div class="project-card">
-                    <h3>ERP StaceyleeCloseth</h3>
-                    <p class="project-type">Mini ERP System</p>
-                    <p>Complete system managing sales, inventory, clients, purchases, employees, and reports</p>
-                    <div class="tech-stack">HTML • CSS • JavaScript • PHP • MySQL</div>
-                </div>
-                <div class="project-card">
-                    <h3>OpenLP Script</h3>
-                    <p class="project-type">Worship Media Manager</p>
-                    <p>Backend system for OpenLP with terminal integration and web UI</p>
-                    <div class="tech-stack">React • Node.js • SQLite</div>
-                </div>
-                <div class="project-card">
-                    <h3>Network Monitoring Tool</h3>
-                    <p class="project-type">Netwfv 1.0</p>
-                    <p>Monitors device availability with alert system for network infrastructure</p>
-                    <div class="tech-stack">Python • C • Shell Script</div>
+                <div class="engagements">
+                    <article class="engagement">
+                        <p class="eyebrow">Start here</p>
+                        <h3>Consulting and analysis</h3>
+                        <p>A focused engagement to understand your situation and decide what to do before committing a larger budget.</p>
+                        <ul class="checklist">
+                            <li>Process and systems analysis</li>
+                            <li>Written findings and options</li>
+                            <li>Roadmap with estimates</li>
+                        </ul>
+                    </article>
+                    <article class="engagement">
+                        <p class="eyebrow">Build</p>
+                        <h3>Solution delivery</h3>
+                        <p>A defined solution, such as an ERP, Android app or AI integration, with an agreed scope, timeline and price.</p>
+                        <ul class="checklist">
+                            <li>Written scope and estimate</li>
+                            <li>Regular demos during the build</li>
+                            <li>Launch, training and documentation</li>
+                        </ul>
+                    </article>
+                    <article class="engagement">
+                        <p class="eyebrow">Grow</p>
+                        <h3>Ongoing partnership</h3>
+                        <p>A monthly arrangement for support, improvements and advice as your business and systems evolve.</p>
+                        <ul class="checklist">
+                            <li>Monthly planning of priorities</li>
+                            <li>Updates and security patches</li>
+                            <li>Direct line to the team</li>
+                        </ul>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact-section">
-            <h2 class="center-text-title">Let's Work Together</h2>
-            <p class="center-text-title">Get in touch to discuss your project</p>
-            <div class="contact-content">
-                <!-- Contact information will be added here -->
+        <!-- Technology -->
+        <section id="stack" class="section">
+            <div class="container">
+                <div class="section-head section-head-split">
+                    <div>
+                        <p class="eyebrow">Technology</p>
+                        <h2>Tools we work with</h2>
+                    </div>
+                    <p class="lead">We choose established, well-supported technology so your system is easy to host, hire for and maintain after we hand it over.</p>
+                </div>
+                <dl class="stack">
+                    <div>
+                        <dt>Front end</dt>
+                        <dd>React, JavaScript, HTML and CSS, Tailwind CSS, Vite</dd>
+                    </div>
+                    <div>
+                        <dt>Back end</dt>
+                        <dd>Node.js, Express, PHP, Python, REST APIs</dd>
+                    </div>
+                    <div>
+                        <dt>Databases</dt>
+                        <dd>PostgreSQL, MySQL, SQLite</dd>
+                    </div>
+                    <div>
+                        <dt>Mobile and desktop</dt>
+                        <dd>Android (Java, Kotlin), C, Python</dd>
+                    </div>
+                    <div>
+                        <dt>Infrastructure</dt>
+                        <dd>Linux servers, Docker, Railway, Render, Git</dd>
+                    </div>
+                    <div>
+                        <dt>AI and automation</dt>
+                        <dd>AI agents and chatbots, Python, Bash, PowerShell, cron</dd>
+                    </div>
+                </dl>
             </div>
         </section>
 
-        <!-- Footer -->
-        <footer>
-            <p>&copy; 2026 ITMC Software Consulting. All rights reserved.</p>
-        </footer>
+        <!-- About -->
+        <section id="about" class="section section-alt">
+            <div class="container about-grid">
+                <div class="section-head">
+                    <p class="eyebrow">About</p>
+                    <h2>A small team, directly involved</h2>
+                </div>
+                <div class="about-copy">
+                    <p>ITMC is a software consultancy that works closely with a small number of clients at a time. The people you talk to at the start are the people who design, write and support your software.</p>
+                    <p>We have built laboratory systems, ERPs, financial tools, streaming platforms and the automation that keeps them running. Most of our work starts with one problem a business can't solve with the tools it already has.</p>
+                </div>
+            </div>
+        </section>
 
-        <script src="js/functions.js"></script>
-    </body>
+        <!-- FAQ -->
+        <section id="faq" class="section">
+            <div class="container about-grid">
+                <div class="section-head">
+                    <p class="eyebrow">FAQ</p>
+                    <h2>Common questions</h2>
+                </div>
+                <div class="faq">
+                    <details>
+                        <summary>Do we have to build something after a consulting engagement?</summary>
+                        <p>No. The analysis and recommendations are yours. Sometimes the best answer is an existing product or a process change, and we'll tell you if that's the case.</p>
+                    </details>
+                    <details>
+                        <summary>Is AI right for my business?</summary>
+                        <p>Not always. We look at your processes and data first, then point out where AI would save real time and where simpler automation does the job better and costs less.</p>
+                    </details>
+                    <details>
+                        <summary>Why a custom ERP instead of an off-the-shelf one?</summary>
+                        <p>Off-the-shelf ERPs work well when your processes match theirs. When they don't, a system built around your workflow can be simpler for your team to use. We'll compare both honestly during the analysis.</p>
+                    </details>
+                    <details>
+                        <summary>How much does a project cost?</summary>
+                        <p>It depends on the size of the system. After a first conversation we send a written scope with an estimate, so you know the cost before any work starts.</p>
+                    </details>
+                    <details>
+                        <summary>How long does a typical project take?</summary>
+                        <p>Smaller websites and tools can take a few weeks. Business systems such as an ERP or booking platform usually take a few months, delivered in stages so you can start using parts of it early.</p>
+                    </details>
+                    <details>
+                        <summary>Can you work on a system someone else built?</summary>
+                        <p>Yes. We start with a review of the existing code and infrastructure, then recommend whether to maintain, improve or replace it.</p>
+                    </details>
+                    <details>
+                        <summary>What happens after launch?</summary>
+                        <p>We provide training and documentation, and offer ongoing support for fixes, updates and new features. You're not locked in: the code and documentation are yours to take elsewhere.</p>
+                    </details>
+                    <details>
+                        <summary>I'm not sure what I need. Can we still talk?</summary>
+                        <p>Yes. Many projects start with a description of a problem rather than a list of features. Send us what's not working and we'll suggest options.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section contact">
+            <div class="container contact-grid">
+                <div class="contact-intro">
+                    <p class="eyebrow">Contact</p>
+                    <h2>Let's talk about your business</h2>
+                    <p class="lead">Tell us what's slowing your team down. We'll come back with questions, a first view of the options, and how we'd approach it.</p>
+                    <div class="contact-direct">
+                        <p class="eyebrow">Email</p>
+                        <a href="mailto:info@itmc.cloud" class="contact-email">info@itmc.cloud</a>
+                    </div>
+                </div>
+
+                <form class="brief" id="brief-form" novalidate>
+                    <fieldset class="brief-field">
+                        <legend>What do you need?</legend>
+                        <div class="chips">
+                            <label class="chip"><input type="checkbox" name="type" value="Consulting and analysis"><span>Consulting</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="ERP system"><span>ERP</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="CRM"><span>CRM</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Booking and scheduling"><span>Booking system</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Android app"><span>Android app</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="AI and automation"><span>AI and automation</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Custom software or web platform"><span>Custom software</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Support for an existing system"><span>Support</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Not sure yet"><span>Not sure yet</span></label>
+                        </div>
+                    </fieldset>
+
+                    <div class="brief-row">
+                        <label class="brief-field">
+                            <span>Your name</span>
+                            <input type="text" name="name" autocomplete="name" required>
+                        </label>
+                        <label class="brief-field">
+                            <span>Company <em>(optional)</em></span>
+                            <input type="text" name="company" autocomplete="organization">
+                        </label>
+                    </div>
+
+                    <label class="brief-field">
+                        <span>When would you like to start?</span>
+                        <select name="timeline">
+                            <option value="As soon as possible">As soon as possible</option>
+                            <option value="In the next 1–3 months" selected>In the next 1–3 months</option>
+                            <option value="Later this year">Later this year</option>
+                            <option value="Just exploring">Just exploring</option>
+                        </select>
+                    </label>
+
+                    <label class="brief-field">
+                        <span>What are you trying to solve?</span>
+                        <textarea name="details" rows="4" required placeholder="e.g. We track orders in spreadsheets and keep losing track of inventory."></textarea>
+                    </label>
+
+                    <div class="brief-actions">
+                        <button type="submit" class="btn btn-light">Open email draft</button>
+                        <p class="brief-note" id="brief-status" role="status">Opens your email app with the details filled in.</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> ITMC Software Consulting · <a href="mailto:info@itmc.cloud">info@itmc.cloud</a></p>
+            <nav aria-label="Footer">
+                <a href="#solutions">Solutions</a>
+                <a href="#work">Work</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="js/functions.js"></script>
+</body>
 </html>
