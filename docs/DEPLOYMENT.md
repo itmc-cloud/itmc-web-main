@@ -54,6 +54,19 @@ error like *"untracked working tree files would be overwritten by merge"* means 
 repository conflicts with a file created directly on the server. Remove one of the two copies and
 deploy again.
 
+### CDN cache
+
+itmc.cloud is served through Hostinger's CDN. HTML pages update immediately, but CSS and JavaScript
+are cached for up to 7 days (`Cache-Control: max-age=604800`). In December 2026 this caused visitors
+to receive new pages with old styles and scripts.
+
+The fix is built in: `python tools/build_es.py build` adds a content-based version tag to every CSS
+and JavaScript link (`style.css?v=…`). When a file changes, its tag changes, so the CDN and browsers
+fetch the new copy. **Run the build before every commit.**
+
+If the site still looks outdated after a deployment, clear the CDN cache in hPanel → **Websites** →
+itmc.cloud → **Performance** → **CDN** → **Flush cache**.
+
 ## Vercel
 
 - Every pushed branch and every pull request gets a **preview URL**, posted as a comment on the pull
@@ -96,6 +109,6 @@ This gives one final review step before changes reach itmc.cloud.
 ## Before going live: checklist
 
 - [ ] Vercel preview reviewed in English and Spanish, desktop and phone
-- [ ] `python tools/build_es.py build` run and no missing translations
+- [ ] `python tools/build_es.py build` run (version tags updated, no missing translations)
 - [ ] Links, menu, project filter and contact form tested on the preview
 - [ ] New pages added to `sitemap.xml`

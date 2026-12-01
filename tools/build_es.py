@@ -9,6 +9,7 @@ Workflow when English text changes: edit the English page, run `build`.
 Strings without a translation are reported and kept in English; add them
 to i18n/es.json and run `build` again.
 """
+import hashlib
 import json
 import re
 import sys
@@ -26,7 +27,26 @@ META_NAMES = {"description", "og:title", "og:description"}
 RAW_TAGS = {"script", "style"}
 NO_TRANSLATE_TAGS = {"pre", "code"}
 
+# Files whose links get a content-based version tag (?v=...) so browsers and the
+# Hostinger CDN always fetch the new copy after a change.
+VERSIONED_ASSETS = ["css/style.css", "js/functions.js"]
+
 SWITCH_RE = re.compile(r'\s*<a class="lang-switch"[^>]*>.*?</a>', re.S)
+
+
+def asset_versions():
+    return {
+        asset: hashlib.sha256((ROOT / asset).read_bytes()).hexdigest()[:10]
+        for asset in VERSIONED_ASSETS
+    }
+
+
+def stamp_assets(html, versions):
+    """Point css/js links at ?v=<content hash>, replacing any previous tag."""
+    for asset, version in versions.items():
+        pattern = r'((?:href|src)="/?)' + re.escape(asset) + r'(?:\?v=[0-9a-f]+)?"'
+        html = re.sub(pattern, lambda m, a=asset, v=version: f'{m.group(1)}{a}?v={v}"', html)
+    return html
 
 
 def normalize(text):
@@ -148,13 +168,24 @@ def build():
         missing.add(key)
         return key
 
+    versions = asset_versions()
     out_dir = ROOT / "es"
     out_dir.mkdir(exist_ok=True)
+
+    # The bilingual 404 page isn't translated, but its asset links need the version tag too
+    not_found = ROOT / "404.html"
+    if not_found.exists():
+        original = not_found.read_text(encoding="utf-8")
+        stamped = stamp_assets(original, versions)
+        if stamped != original:
+            not_found.write_text(stamped, encoding="utf-8", newline="\n")
+
     for page in PAGES:
-        source = (ROOT / page).read_text(encoding="utf-8")
-        # English page: make sure it links to its Spanish version
+        original = (ROOT / page).read_text(encoding="utf-8")
+        source = stamp_assets(original, versions)
+        # English page: version its css/js links and make sure it links to its Spanish version
         english = add_switch(source, lang_switch(True, page))
-        if english != source:
+        if english != original:
             (ROOT / page).write_text(english, encoding="utf-8", newline="\n")
 
         walker = Walker(translate=translate, page=page)
@@ -165,6 +196,7 @@ def build():
         html = add_switch(html, lang_switch(False, page))
         (out_dir / page).write_text(html, encoding="utf-8", newline="\n")
     print(f"Built {len(PAGES)} Spanish pages in es/")
+    print("Asset versions: " + ", ".join(f"{a}?v={v}" for a, v in versions.items()))
     if missing:
         print(f"{len(missing)} strings have no translation yet (kept in English):")
         for key in sorted(missing):
