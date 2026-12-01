@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Proyectos · ITMC Software Consulting and Technical Support</title>
+    <meta name="description" content="21 proyectos en salud, comercio, finanzas, medios, investigación y operaciones de TI.">
+    <meta name="theme-color" content="#23223d">
+    <meta property="og:title" content="Proyectos · ITMC Software Consulting and Technical Support">
+    <meta property="og:description" content="21 proyectos en salud, comercio, finanzas, medios, investigación y operaciones de TI.">
+    <meta property="og:image" content="../img/itmc.png">
+    <link rel="icon" type="image/png" href="../img/itmc-transparent.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Ir al contenido</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="Inicio de ITMC">
+                <img src="../img/itmc-transparent.png" alt="ITMC" width="112" height="35">
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span class="sr-only">Menú</span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+            <nav id="site-nav" class="site-nav">
+                <a href="about.html">Nosotros</a>
+                <a href="services.html">Servicios</a>
+                <a href="work.html" aria-current="page">Proyectos</a>
+                <a href="contact.html">Contacto</a>
+                <a class="lang-switch" href="../work.html" hreflang="en" lang="en" aria-label="View this page in English">EN</a>
+                <a href="contact.html" class="btn btn-small">Agendar una consulta</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Inicio</a> <span aria-hidden="true">/</span> Proyectos</p>
+                <h1>Software que resuelve problemas reales de negocio.</h1>
+                <p class="lead">21 proyectos para laboratorios, clínicas, comercios, emisoras de radio, iglesias y equipos de TI. Filtre por tipo para ver lo más cercano a sus necesidades.</p>
+            </div>
+        </section>
+
+        <section id="case-studies" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Casos de estudio</p>
+                    <h2>Una mirada más de cerca</h2>
+                </div>
+                <ul class="solution-cards case-cards">
+                    <li>
+                        <a href="case-laboratory.html" class="solution-card">
+                            <span class="solution-num">Laboratorio clínico</span>
+                            <h3>Sistema de gestión de laboratorio</h3>
+                            <p>Un sistema web de gestión de laboratorio que permite a los pacientes agendar y dar seguimiento a sus citas, y le da al personal un solo lugar para manejar el flujo de trabajo diario.</p>
+                            <span class="link-arrow">Ver el caso de estudio</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="case-erp.html" class="solution-card">
+                            <span class="solution-num">Negocio minorista</span>
+                            <h3>ERP a la medida</h3>
+                            <p>Un mini ERP construido según cómo el negocio vende, compra y reporta, para que toda la empresa trabaje con los mismos datos.</p>
+                            <span class="link-arrow">Ver el caso de estudio</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="case-earthquake.html" class="solution-card">
+                            <span class="solution-num">Prototipo de investigación</span>
+                            <h3>Red de detección de sismos</h3>
+                            <p>Una app experimental para Android en la que cada teléfono funciona como un nodo sensor, comparte datos de movimiento a través de Firebase y alerta a los demás nodos cuando detecta un sismo.</p>
+                            <span class="link-arrow">Ver el caso de estudio</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Work -->
+        <section id="work" class="section">
+            <div class="container">
+                <div class="section-head section-head-split">
+                    <div>
+                        <h2>Todos los proyectos</h2>
+                        <p class="section-note">Los nombres de los clientes se mantienen confidenciales. Los detalles de cada proyecto están disponibles a solicitud.</p>
+                    </div>
+                    <div class="filters" role="group" aria-label="Filtrar proyectos">
+                        <button type="button" class="filter" data-filter="all" aria-pressed="true">Todos</button>
+                        <button type="button" class="filter" data-filter="web" aria-pressed="false">Web y SaaS</button>
+                        <button type="button" class="filter" data-filter="business" aria-pressed="false">Sistemas empresariales</button>
+                        <button type="button" class="filter" data-filter="mobile" aria-pressed="false">Android</button>
+                        <button type="button" class="filter" data-filter="media" aria-pressed="false">Medios y radio</button>
+                        <button type="button" class="filter" data-filter="sites" aria-pressed="false">Sitios web</button>
+                        <button type="button" class="filter" data-filter="automation" aria-pressed="false">Automatización</button>
+                    </div>
+                </div>
+
+                <ul class="work-list" id="work-list">
+                    <li class="work-item" data-category="web">
+                        <div class="work-title">
+                            <h3>Sistema de gestión de laboratorio</h3>
+                            <span>Laboratorio clínico</span>
+                        </div>
+                        <p>Agendamiento de citas, seguimiento del flujo de muestras y un portal donde los pacientes siguen sus citas.</p>
+                        <p class="meta">PHP · MySQL · JavaScript</p>
+                        <a href="case-laboratory.html" class="link-arrow case-link">Ver el caso de estudio</a>
+                    </li>
+                    <li class="work-item" data-category="web">
+                        <div class="work-title">
+                            <h3>Sistema de agendamiento de citas</h3>
+                            <span>Clínica médica</span>
+                        </div>
+                        <p>Citas en línea para un consultorio médico: los pacientes eligen un servicio y un horario, y la clínica gestiona su agenda diaria en un solo lugar.</p>
+                        <p class="meta">React · PostgreSQL · CSS</p>
+                    </li>
+                    <li class="work-item" data-category="web">
+                        <div class="work-title">
+                            <h3>Plataforma de control financiero</h3>
+                            <span>Producto SaaS</span>
+                        </div>
+                        <p>Control de ingresos y gastos con saldos actualizados y reportes financieros exportables.</p>
+                        <p class="meta">React · Tailwind · Express · PostgreSQL</p>
+                    </li>
+                    <li class="work-item" data-category="web">
+                        <div class="work-title">
+                            <h3>Tienda en línea con panel administrativo</h3>
+                            <span>Comercio de persianas</span>
+                        </div>
+                        <p>Venta de productos en línea, con un panel administrativo donde el personal gestiona el catálogo y los pedidos.</p>
+                        <p class="meta">Python · SQLite</p>
+                    </li>
+                    <li class="work-item" data-category="business">
+                        <div class="work-title">
+                            <h3>ERP a la medida</h3>
+                            <span>Negocio minorista</span>
+                        </div>
+                        <p>Ventas, inventario, compras, clientes y personal gestionados en un solo sistema, con reportes que abarcan todo.</p>
+                        <p class="meta">PHP · MySQL · JavaScript</p>
+                        <a href="case-erp.html" class="link-arrow case-link">Ver el caso de estudio</a>
+                    </li>
+                    <li class="work-item" data-category="business">
+                        <div class="work-title">
+                            <h3>CRM de escritorio</h3>
+                            <span>Pequeña empresa</span>
+                        </div>
+                        <p>Aplicación para Windows y macOS para gestionar clientes y su historial de compras.</p>
+                        <p class="meta">C · Python · SQLite</p>
+                    </li>
+                    <li class="work-item" data-category="business">
+                        <div class="work-title">
+                            <h3>Gestión de pacientes veterinarios</h3>
+                            <span>Profesional de veterinaria</span>
+                        </div>
+                        <p>Lleva un expediente completo de cada animal y su dueño, con un calendario para notas, chequeos programados y controles de seguimiento para que no se pierda ningún tratamiento.</p>
+                        <p class="meta">Expedientes · Calendario · Recordatorios de seguimiento</p>
+                    </li>
+                    <li class="work-item" data-category="mobile">
+                        <div class="work-title">
+                            <h3>Reproductor de radio para Android</h3>
+                            <span>Emisora de radio</span>
+                        </div>
+                        <p>App nativa para Android que se conecta al servidor de audio de la emisora para que los oyentes la escuchen en vivo desde su teléfono.</p>
+                        <p class="meta">Android · Streaming de audio</p>
+                    </li>
+                    <li class="work-item" data-category="mobile">
+                        <div class="work-title">
+                            <h3>Red de detección de sismos</h3>
+                            <span>Prototipo de investigación</span>
+                        </div>
+                        <p>App experimental para Android que convierte teléfonos en nodos sensores. Cada dispositivo lee sus sensores de movimiento y envía los datos a un servidor de Firebase; cuando se detecta un sismo, los demás nodos reciben una alerta. Incluye reportes de los eventos registrados.</p>
+                        <p class="meta">Android · Firebase · Sensores del dispositivo · Notificaciones push</p>
+                        <a href="case-earthquake.html" class="link-arrow case-link">Ver el caso de estudio</a>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>Plataforma de radio en línea</h3>
+                            <span>Emisora de radio en línea</span>
+                        </div>
+                        <p>Sitio web de transmisión en vivo, app Android y el servidor multimedia en Docker que respalda a ambos.</p>
+                        <p class="meta">React · Vite · Android · Docker</p>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>Sistema de transmisión de video en vivo</h3>
+                            <span>Producción de transmisiones en vivo</span>
+                        </div>
+                        <p>Toma la señal en vivo de cámaras de video, la procesa y la transmite a plataformas como Facebook e Instagram, para que un evento pueda salir en vivo en varios canales a la vez.</p>
+                        <p class="meta">Captura de cámaras · Codificación de video · Transmisión multiplataforma</p>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>App de mensajería digital por radio</h3>
+                            <span>Comunicación por radio VHF/UHF</span>
+                        </div>
+                        <p>Codifica y decodifica texto en forma de audio para enviarlo por radios portátiles como Baofeng y otros equipos VHF/UHF. Admite varias técnicas de modulación y también puede transmitir imágenes por el mismo enlace de audio.</p>
+                        <p class="meta">Procesamiento digital de señales · Modulación de audio · Transmisión de imágenes</p>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>Gráficos para transmisiones en vivo</h3>
+                            <span>Producción de streaming</span>
+                        </div>
+                        <p>Plugin para OBS con gráficos de tercio inferior en tiempo real, textos actualizados en vivo y animaciones.</p>
+                        <p class="meta">JavaScript · Python · CSS</p>
+                    </li>
+                    <li class="work-item" data-category="media">
+                        <div class="work-title">
+                            <h3>Sistema de presentaciones para cultos</h3>
+                            <span>Iglesia</span>
+                        </div>
+                        <p>Servicio back end e interfaz web para manejar presentaciones de OpenLP durante los cultos en vivo.</p>
+                        <p class="meta">React · Node.js · SQLite</p>
+                    </li>
+                    <li class="work-item" data-category="sites">
+                        <div class="work-title">
+                            <h3>Sitio web comunitario</h3>
+                            <span>Iglesia</span>
+                        </div>
+                        <p>Calendario de eventos, anuncios, prédicas en video y audio, y formularios de contacto para una organización religiosa.</p>
+                        <p class="meta">React · Tailwind</p>
+                    </li>
+                    <li class="work-item" data-category="sites">
+                        <div class="work-title">
+                            <h3>Blog y tienda en línea</h3>
+                            <span>Editorial de contenidos</span>
+                        </div>
+                        <p>Sitio en WordPress que combina un blog con venta de productos, administrado por el propio equipo del cliente.</p>
+                        <p class="meta">WordPress</p>
+                    </li>
+                    <li class="work-item" data-category="sites">
+                        <div class="work-title">
+                            <h3>Sitio web con catálogo de productos</h3>
+                            <span>Empresa de persianas</span>
+                        </div>
+                        <p>Catálogo de productos en línea con un sistema de consultas que envía las solicitudes directamente al equipo de ventas.</p>
+                        <p class="meta">HTML · CSS · JavaScript</p>
+                    </li>
+                    <li class="work-item" data-category="sites">
+                        <div class="work-title">
+                            <h3>Portafolio de arte en línea</h3>
+                            <span>Diseño gráfico</span>
+                        </div>
+                        <p>Sitio de portafolio que presenta obras de diseño gráfico en una galería limpia que mantiene el foco en el arte.</p>
+                        <p class="meta">Portafolio · Galería</p>
+                    </li>
+                    <li class="work-item" data-category="automation">
+                        <div class="work-title">
+                            <h3>Automatización de integridad de archivos</h3>
+                            <span>Operaciones de TI</span>
+                        </div>
+                        <p>Tarea programada en Linux que cuenta, ordena y verifica archivos en varios servidores mediante SSH.</p>
+                        <p class="meta">Linux · SSH · Shell</p>
+                    </li>
+                    <li class="work-item" data-category="automation">
+                        <div class="work-title">
+                            <h3>Sistema de actualizaciones remotas</h3>
+                            <span>Operaciones de TI</span>
+                        </div>
+                        <p>Busca, verifica, descarga y ejecuta actualizaciones en equipos remotos sin pasos manuales.</p>
+                        <p class="meta">Python · C · Shell</p>
+                    </li>
+                    <li class="work-item" data-category="automation">
+                        <div class="work-title">
+                            <h3>Monitoreo de red y alertas</h3>
+                            <span>Operaciones de TI</span>
+                        </div>
+                        <p>Vigila la disponibilidad de los dispositivos de una red y envía alertas cuando algo deja de responder.</p>
+                        <p class="meta">Python · C · Shell</p>
+                    </li>
+                </ul>
+                <p class="work-count" id="work-count" role="status"></p>
+            </div>
+        </section>
+
+        <!-- Call to action -->
+        <section class="section contact cta-band">
+            <div class="container cta-inner">
+                <div>
+                    <h2>¿Tiene un problema similar?</h2>
+                    <p class="lead">Lo más probable es que ya hayamos resuelto algo parecido. Hablemos de su proyecto.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn btn-light">Agendar una consulta</a>
+                    <a class="btn btn-wa" data-whatsapp hidden target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.2 1.6 2.1 2.1.3.2.4.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.2 1.2-.6 1.5-.5.4-1.3.6-2.1.4-1.3-.3-2.7-1-3.9-2.2-1.4-1.4-2.2-3-2.4-4.1-.1-.8.1-1.5.4-1.9z"/></svg>WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="../img/itmc-transparent.png" alt="ITMC" width="112" height="35">
+                <p>Ingeniería de software y consultoría tecnológica. Empresa familiar de Chitré, Panamá.</p>
+                <p class="footer-motto">Su éxito es nuestro compromiso.</p>
+            </div>
+            <nav aria-label="Pie de página">
+                <p class="footer-title">Empresa</p>
+                <a href="about.html">Nosotros</a>
+                <a href="services.html">Servicios</a>
+                <a href="qa.html">QA como servicio</a>
+                <a href="work.html">Proyectos</a>
+                <a href="contact.html">Contacto</a>
+            </nav>
+            <div>
+                <p class="footer-title">Contáctenos</p>
+                <a href="mailto:info@itmc.cloud">info@itmc.cloud</a>
+                <a data-whatsapp hidden target="_blank" rel="noopener">WhatsApp</a>
+                <span>Chitré, Panamá</span>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span id="year">2026</span> ITMC Software Consulting and Technical Support</p>
+        </div>
+    </footer>
+
+    <a class="wa-float" data-whatsapp hidden target="_blank" rel="noopener" aria-label="Escriba a ITMC por WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.2 1.6 2.1 2.1.3.2.4.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.2 1.2-.6 1.5-.5.4-1.3.6-2.1.4-1.3-.3-2.7-1-3.9-2.2-1.4-1.4-2.2-3-2.4-4.1-.1-.8.1-1.5.4-1.9z"/></svg>
+    </a>
+
+    <script src="../js/functions.js"></script>
+</body>
+</html>

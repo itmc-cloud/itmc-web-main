@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>QA as a Service · ITMC Software Consulting and Technical Support</title>
+    <meta name="description" content="Use ITMC as your external QA team: manual testing and Playwright test automation without building an internal QA department.">
+    <meta name="theme-color" content="#23223d">
+    <meta property="og:title" content="QA as a Service · ITMC Software Consulting and Technical Support">
+    <meta property="og:description" content="Use ITMC as your external QA team: manual testing and Playwright test automation without building an internal QA department.">
+    <meta property="og:image" content="img/itmc.png">
+    <link rel="icon" type="image/png" href="img/itmc-transparent.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="ITMC home">
+                <img src="img/itmc-transparent.png" alt="ITMC" width="112" height="35">
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span class="sr-only">Menu</span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+            <nav id="site-nav" class="site-nav">
+                <a href="about.html">About</a>
+                <a href="services.html" aria-current="page">Services</a>
+                <a href="work.html">Work</a>
+                <a href="contact.html">Contact</a>
+                <a class="lang-switch" href="es/qa.html" hreflang="es" lang="es" aria-label="Ver esta página en español">ES</a>
+                <a href="contact.html" class="btn btn-small">Book a consultation</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="container">
+                <p class="breadcrumb"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <a href="services.html">Services</a> <span aria-hidden="true">/</span> QA as a Service</p>
+                <p class="eyebrow">Quality engineering</p>
+                <h1>Your external QA team, without building one.</h1>
+                <p class="lead">Software should not only work. It should keep working. ITMC tests your software by hand and with automated suites, so every release is checked before it reaches your users.</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Talk to us about QA</a>
+                    <a href="#how" class="link-arrow">How it works</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Who it's for</p>
+                    <h2>When QA as a Service makes sense</h2>
+                </div>
+                <ul class="values qa-for">
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M17 11h4M19 9v4"/></svg>
+                        <h3>Teams without a QA department</h3>
+                        <p>Your developers build and ship, but nobody's job is to try to break things before users do.</p>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 2 5 5.5 5 9l-2 4H9l-2-4c0-3.5 2-7 5-9z"/><circle cx="12" cy="10" r="1.5"/><path d="M9 16l-2 4M15 16l2 4"/></svg>
+                        <h3>Products about to launch</h3>
+                        <p>A full test cycle before going live, so your first users don't become your testers.</p>
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/><path d="M12 8v4l3 2"/></svg>
+                        <h3>Updates that keep breaking things</h3>
+                        <p>Automated regression tests catch old bugs before they come back with each release.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head section-head-split">
+                    <div>
+                        <p class="eyebrow">What's included</p>
+                        <h2>Manual testing and test automation</h2>
+                    </div>
+                    <p class="lead">People find the problems automation can't imagine. Automation repeats every check on every release without getting tired. You get both.</p>
+                </div>
+                <div class="area-split">
+                    <div class="area-groups area-groups-stack">
+                        <div class="group">
+                            <h3>Manual testing</h3>
+                            <p>We test your software the way your users will actually use it.</p>
+                            <ul class="tags tags-small">
+                                <li>Functional</li>
+                                <li>Regression</li>
+                                <li>Acceptance</li>
+                                <li>Exploratory</li>
+                                <li>Integration</li>
+                                <li>UI</li>
+                                <li>Compatibility</li>
+                                <li>User workflows</li>
+                            </ul>
+                        </div>
+                        <div class="group">
+                            <h3>Test automation</h3>
+                            <p>Automated suites in your repository, running on every change.</p>
+                            <ul class="tags tags-small">
+                                <li>Playwright</li>
+                                <li>TypeScript</li>
+                                <li>API testing</li>
+                                <li>End-to-end</li>
+                                <li>Regression suites</li>
+                                <li>CI/CD execution</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <figure class="terminal" aria-label="Example of an automated test run">
+                            <div class="terminal-bar"><span></span><span></span><span></span><em>example test run</em></div>
+<pre><code><span class="t-dim">$</span> npx playwright test
+
+<span class="t-ok">✓</span> login › signs in with valid credentials <span class="t-dim">(1.2s)</span>
+<span class="t-ok">✓</span> booking › patient books an appointment <span class="t-dim">(2.4s)</span>
+<span class="t-ok">✓</span> invoices › totals include tax <span class="t-dim">(0.8s)</span>
+<span class="t-ok">✓</span> inventory › stock updates after a sale <span class="t-dim">(1.1s)</span>
+<span class="t-ok">✓</span> reports › monthly report exports to PDF <span class="t-dim">(1.9s)</span>
+
+<span class="t-ok">5 passed</span> <span class="t-dim">(7.4s)</span></code></pre>
+                        </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="how" class="section">
+            <div class="container consult-layout">
+                <div>
+                    <p class="eyebrow">How it works</p>
+                    <h2>From first look to every release</h2>
+                    <p class="lead qa-how-lead">We fit into the way your team already works, whether you release once a month or several times a day.</p>
+                </div>
+                <ol class="consult-list">
+                    <li>
+                        <h3>Review your application</h3>
+                        <p>We learn what your software does, who uses it, and where a failure would hurt the most.</p>
+                    </li>
+                    <li>
+                        <h3>Write a test plan</h3>
+                        <p>We agree with you on what will be tested, how, and what counts as ready to release.</p>
+                    </li>
+                    <li>
+                        <h3>Test and report</h3>
+                        <p>Manual testing of the agreed scope, with clear bug reports your developers can act on immediately.</p>
+                    </li>
+                    <li>
+                        <h3>Automate the critical flows</h3>
+                        <p>Logins, payments, bookings and other key paths become automated tests that run on their own.</p>
+                    </li>
+                    <li>
+                        <h3>Check every release</h3>
+                        <p>Tests run in your CI/CD pipeline, and new features are tested before they reach your users.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container consult-layout">
+                <div>
+                    <p class="eyebrow">What you receive</p>
+                    <h2>Clear results, not just "it works"</h2>
+                </div>
+                <ul class="checklist qa-deliverables">
+                    <li>A test plan agreed with your team</li>
+                    <li>Bug reports with steps to reproduce, expected and actual results, and screenshots</li>
+                    <li>An automated test suite in your own repository, written in Playwright and TypeScript</li>
+                    <li>Test reports for each release</li>
+                    <li>Regression checks running in your pipeline</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Ways to engage</p>
+                    <h2>Choose what fits your team</h2>
+                </div>
+                <div class="engagements">
+                    <article class="engagement">
+                        <p class="eyebrow">One time</p>
+                        <h3>Release test cycle</h3>
+                        <p>A complete round of testing before a launch or a major release.</p>
+                        <ul class="checklist">
+                            <li>Test plan and full test pass</li>
+                            <li>Prioritized bug reports</li>
+                            <li>Retest of fixes</li>
+                        </ul>
+                    </article>
+                    <article class="engagement">
+                        <p class="eyebrow">Ongoing</p>
+                        <h3>Monthly QA</h3>
+                        <p>Your external QA team, testing every release as part of your regular cycle.</p>
+                        <ul class="checklist">
+                            <li>Testing of each release</li>
+                            <li>Growing regression suite</li>
+                            <li>Regular quality reports</li>
+                        </ul>
+                    </article>
+                    <article class="engagement">
+                        <p class="eyebrow">Setup</p>
+                        <h3>Test automation setup</h3>
+                        <p>We build the automated suite and pipeline, then hand it over to your team.</p>
+                        <ul class="checklist">
+                            <li>Playwright and TypeScript suite</li>
+                            <li>CI/CD integration</li>
+                            <li>Documentation and handover</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to action -->
+        <section class="section contact cta-band">
+            <div class="container cta-inner">
+                <div>
+                    <h2>Ready to test with confidence?</h2>
+                    <p class="lead">Tell us about your software and how you release it. We'll suggest the right level of QA.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn btn-light">Book a consultation</a>
+                    <a class="btn btn-wa" data-whatsapp hidden target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.2 1.6 2.1 2.1.3.2.4.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.2 1.2-.6 1.5-.5.4-1.3.6-2.1.4-1.3-.3-2.7-1-3.9-2.2-1.4-1.4-2.2-3-2.4-4.1-.1-.8.1-1.5.4-1.9z"/></svg>WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="img/itmc-transparent.png" alt="ITMC" width="112" height="35">
+                <p>Software engineering and technology consulting. Family-based, from Chitré, Panama.</p>
+                <p class="footer-motto">Your success is our commitment.</p>
+            </div>
+            <nav aria-label="Footer">
+                <p class="footer-title">Company</p>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="qa.html">QA as a Service</a>
+                <a href="work.html">Work</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div>
+                <p class="footer-title">Get in touch</p>
+                <a href="mailto:info@itmc.cloud">info@itmc.cloud</a>
+                <a data-whatsapp hidden target="_blank" rel="noopener">WhatsApp</a>
+                <span>Chitré, Panama</span>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span id="year">2026</span> ITMC Software Consulting and Technical Support</p>
+        </div>
+    </footer>
+
+    <a class="wa-float" data-whatsapp hidden target="_blank" rel="noopener" aria-label="Chat with ITMC on WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.2 1.6 2.1 2.1.3.2.4.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.2 1.2-.6 1.5-.5.4-1.3.6-2.1.4-1.3-.3-2.7-1-3.9-2.2-1.4-1.4-2.2-3-2.4-4.1-.1-.8.1-1.5.4-1.9z"/></svg>
+    </a>
+
+    <script src="js/functions.js"></script>
+</body>
+</html>

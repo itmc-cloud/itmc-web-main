@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact · ITMC Software Consulting and Technical Support</title>
+    <meta name="description" content="Contact ITMC by email or WhatsApp to talk about your project.">
+    <meta name="theme-color" content="#23223d">
+    <meta property="og:title" content="Contact · ITMC Software Consulting and Technical Support">
+    <meta property="og:description" content="Contact ITMC by email or WhatsApp to talk about your project.">
+    <meta property="og:image" content="img/itmc.png">
+    <link rel="icon" type="image/png" href="img/itmc-transparent.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="ITMC home">
+                <img src="img/itmc-transparent.png" alt="ITMC" width="112" height="35">
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span class="sr-only">Menu</span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+            <nav id="site-nav" class="site-nav">
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="work.html">Work</a>
+                <a href="contact.html" aria-current="page">Contact</a>
+                <a class="lang-switch" href="es/contact.html" hreflang="es" lang="es" aria-label="Ver esta página en español">ES</a>
+                <a href="contact.html" class="btn btn-small">Book a consultation</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Contact -->
+        <section id="contact" class="section contact contact-page">
+            <div class="container contact-grid">
+                <div class="contact-intro">
+                    <p class="eyebrow">Contact</p>
+                    <h1>Let's talk about your business</h1>
+                    <p class="lead">Tell us what's slowing your team down. We'll come back with questions, a first view of the options, and how we'd approach it.</p>
+                    <ul class="contact-channels">
+                        <li>
+                            <span class="eyebrow">Email</span>
+                            <a href="mailto:info@itmc.cloud" class="contact-email">info@itmc.cloud</a>
+                        </li>
+                        <li data-whatsapp hidden>
+                            <span class="eyebrow">WhatsApp</span>
+                            <a data-whatsapp hidden target="_blank" rel="noopener" class="contact-email">Chat with us</a>
+                        </li>
+                        <li>
+                            <span class="eyebrow">Location</span>
+                            <span class="contact-email">Chitré, Panama</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <form class="brief" id="brief-form" novalidate>
+                    <fieldset class="brief-field">
+                        <legend>What do you need?</legend>
+                        <div class="chips">
+                            <label class="chip"><input type="checkbox" name="type" value="Consulting and analysis"><span>Consulting</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="ERP system"><span>ERP</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="CRM"><span>CRM</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Booking and scheduling"><span>Booking system</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Android app"><span>Android app</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="AI and automation"><span>AI and automation</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Custom software or web platform"><span>Custom software</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Support for an existing system"><span>Support</span></label>
+                            <label class="chip"><input type="checkbox" name="type" value="Not sure yet"><span>Not sure yet</span></label>
+                        </div>
+                    </fieldset>
+
+                    <div class="brief-row">
+                        <label class="brief-field">
+                            <span>Your name</span>
+                            <input type="text" name="name" autocomplete="name" required>
+                        </label>
+                        <label class="brief-field">
+                            <span>Company <em>(optional)</em></span>
+                            <input type="text" name="company" autocomplete="organization">
+                        </label>
+                    </div>
+
+                    <label class="brief-field">
+                        <span>When would you like to start?</span>
+                        <select name="timeline">
+                            <option value="As soon as possible">As soon as possible</option>
+                            <option value="In the next 1–3 months" selected>In the next 1–3 months</option>
+                            <option value="Later this year">Later this year</option>
+                            <option value="Just exploring">Just exploring</option>
+                        </select>
+                    </label>
+
+                    <label class="brief-field">
+                        <span>What are you trying to solve?</span>
+                        <textarea name="details" rows="4" required placeholder="e.g. We track orders in spreadsheets and keep losing track of inventory."></textarea>
+                    </label>
+
+                    <div class="brief-actions">
+                        <button type="submit" name="channel" value="email" class="btn btn-light">Send by email</button>
+                        <button type="submit" name="channel" value="whatsapp" class="btn btn-wa" data-whatsapp hidden>Send on WhatsApp</button>
+                        <p class="brief-note" id="brief-status" role="status">Opens your email app with the details filled in.</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="section">
+            <div class="container about-grid">
+                <div class="section-head">
+                    <p class="eyebrow">FAQ</p>
+                    <h2>Common questions</h2>
+                </div>
+                <div class="faq">
+                    <details>
+                        <summary>Do we have to build something after a consulting engagement?</summary>
+                        <p>No. The analysis and recommendations are yours. Sometimes the best answer is an existing product or a process change, and we'll tell you if that's the case.</p>
+                    </details>
+                    <details>
+                        <summary>Is AI right for my business?</summary>
+                        <p>Not always. We look at your processes and data first, then point out where AI would save real time and where simpler automation does the job better and costs less.</p>
+                    </details>
+                    <details>
+                        <summary>Why a custom ERP instead of an off-the-shelf one?</summary>
+                        <p>Off-the-shelf ERPs work well when your processes match theirs. When they don't, a system built around your workflow can be simpler for your team to use. We'll compare both honestly during the analysis.</p>
+                    </details>
+                    <details>
+                        <summary>How do you make sure the software has no errors?</summary>
+                        <p>Every change goes through code review and testing, and new versions are approved by you in a test environment before release. If an issue appears after launch, we fix it as part of our support.</p>
+                    </details>
+                    <details>
+                        <summary>How much does a project cost?</summary>
+                        <p>It depends on the size of the system. After a first conversation we send a written scope with an estimate, so you know the cost before any work starts.</p>
+                    </details>
+                    <details>
+                        <summary>How long does a typical project take?</summary>
+                        <p>Smaller websites and tools can take a few weeks. Business systems such as an ERP or booking platform usually take a few months, delivered in stages so you can start using parts of it early.</p>
+                    </details>
+                    <details>
+                        <summary>Can you work on a system someone else built?</summary>
+                        <p>Yes. We start with a review of the existing code and infrastructure, then recommend whether to maintain, improve or replace it.</p>
+                    </details>
+                    <details>
+                        <summary>What happens after launch?</summary>
+                        <p>We provide training and documentation, and offer ongoing support for fixes, updates and new features. You're not locked in: the code and documentation are yours to take elsewhere.</p>
+                    </details>
+                    <details>
+                        <summary>I'm not sure what I need. Can we still talk?</summary>
+                        <p>Yes. Many projects start with a description of a problem rather than a list of features. Send us what's not working and we'll suggest options.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="img/itmc-transparent.png" alt="ITMC" width="112" height="35">
+                <p>Software engineering and technology consulting. Family-based, from Chitré, Panama.</p>
+                <p class="footer-motto">Your success is our commitment.</p>
+            </div>
+            <nav aria-label="Footer">
+                <p class="footer-title">Company</p>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="qa.html">QA as a Service</a>
+                <a href="work.html">Work</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div>
+                <p class="footer-title">Get in touch</p>
+                <a href="mailto:info@itmc.cloud">info@itmc.cloud</a>
+                <a data-whatsapp hidden target="_blank" rel="noopener">WhatsApp</a>
+                <span>Chitré, Panama</span>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span id="year">2026</span> ITMC Software Consulting and Technical Support</p>
+        </div>
+    </footer>
+
+    <a class="wa-float" data-whatsapp hidden target="_blank" rel="noopener" aria-label="Chat with ITMC on WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path d="M8.5 7.5c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.2 1.6 2.1 2.1.3.2.4.1.6 0l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.2 1.2-.6 1.5-.5.4-1.3.6-2.1.4-1.3-.3-2.7-1-3.9-2.2-1.4-1.4-2.2-3-2.4-4.1-.1-.8.1-1.5.4-1.9z"/></svg>
+    </a>
+
+    <script src="js/functions.js"></script>
+</body>
+</html>

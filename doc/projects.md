@@ -24,6 +24,15 @@ Web app to track income, expenses, generate balances, and produce financial repo
 
 ---
 
+### Clinic Appointment Booking
+**Appointment Booking System for a Medical Clinic**
+
+Online booking system for a doctor's practice: patients choose a service and time slot, and the clinic manages its schedule.
+
+**Technologies:** React • PostgreSQL • CSS
+
+---
+
 ### Sale 1.3
 **SaaS Platform for Product Sales**
 
@@ -53,6 +62,35 @@ Cross-platform Windows/Mac desktop application to manage clients and purchase hi
 
 ---
 
+## Mobile & Experimental
+
+### Android Radio Player
+**Mobile Radio Streaming App**
+
+Android app that receives a live audio stream from a radio station's audio server.
+
+**Technologies:** Android • Audio streaming
+
+---
+
+### Earthquake Detection Network (experimental)
+**Sensor-Based Earthquake Detection and Reporting App**
+
+Android app that reads device motion sensors on multiple nodes and sends the readings to a Firebase server. When shaking is detected, the other nodes receive a notification. Includes reports of recorded events.
+
+**Technologies:** Android • Firebase • Device sensors • Push notifications
+
+---
+
+### Veterinary Control App
+**Veterinary Patient Management**
+
+Application for a veterinary professional to keep records of each animal, with a calendar for notes and follow-up controls.
+
+**Technologies:** (to be confirmed)
+
+---
+
 ## Media & Streaming Solutions
 
 ### InfinityPanama (Web)
@@ -70,6 +108,24 @@ Streaming website for digital radio station with live broadcast and interactive 
 Android mobile app for InfinityPanama radio station with live streaming capabilities.
 
 **Technologies:** Android
+
+---
+
+### Live Video Streaming Pipeline
+**Camera-to-Social Streaming System**
+
+Pipeline that captures live video camera feeds, processes them, and streams to online platforms such as Facebook and Instagram.
+
+**Technologies:** (to be confirmed)
+
+---
+
+### Digital Radio Messaging App
+**Text and Image Transmission over VHF/UHF Radio**
+
+Application that encodes and decodes text as audio for transmission over Baofeng and other VHF/UHF radios. Supports multiple modulation techniques and can transmit images.
+
+**Technologies:** (to be confirmed)
 
 ---
 
@@ -117,6 +173,17 @@ Informational website for religious organization featuring event schedules, anno
 WordPress-based content management system for blogs and online product sales.
 
 **Technologies:** WordPress
+
+---
+
+## Portfolio Sites
+
+### Lizz Portfolio
+**Graphic Design Art Portfolio**
+
+Portfolio website presenting a graphic artist's work.
+
+**Technologies:** (to be confirmed)
 
 ---
 
